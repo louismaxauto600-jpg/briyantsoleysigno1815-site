@@ -1,0 +1,2274 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<meta name="google" content="notranslate">
+<meta name="description" content="MAXIMAX MULTI SERVICES — Immigration Forms and Administrative Assistance Center.">
+<title>IMMIGRATION SERVICES | MAXIMAX MULTI SERVICES</title>
+
+<style>
+:root{
+  --orange:#ff7900;
+  --apricot:#ffb366;
+  --black:#000;
+  --dark:#100700;
+  --border:rgba(255,121,0,.45);
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  color-scheme:dark;
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:linear-gradient(135deg,#000 30%,#241000 65%,#000);
+  color:var(--apricot);
+  min-height:100vh;
+  line-height:1.6;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+button,input,select,textarea{
+  font:inherit;
+}
+
+button{
+  cursor:pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible{
+  outline:3px solid var(--apricot);
+  outline-offset:4px;
+}
+
+header{
+  background:#000;
+  border-bottom:2px solid var(--orange);
+  padding:16px 5%;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.header-inner{
+  max-width:1350px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.brand-logo{
+  width:72px;
+  height:72px;
+  border-radius:50%;
+  object-fit:contain;
+  border:2px solid var(--orange);
+  background:#000;
+  box-shadow:0 0 22px rgba(255,121,0,.4);
+}
+
+.brand h2{
+  color:var(--orange);
+  font-size:20px;
+  font-weight:900;
+}
+
+.brand small{
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.languages{
+  display:flex;
+  gap:7px;
+}
+
+.lang{
+  background:#000;
+  color:var(--apricot);
+  border:1px solid var(--orange);
+  border-radius:7px;
+  padding:9px 14px;
+  font-weight:900;
+}
+
+.lang.active{
+  background:var(--orange);
+  color:#000;
+}
+
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  padding-top:16px;
+}
+
+nav a{
+  border:1px solid var(--border);
+  border-radius:6px;
+  padding:8px 16px;
+  font-size:13px;
+  font-weight:900;
+}
+
+nav a:hover{
+  background:var(--orange);
+  color:#000;
+}
+
+.hero{
+  text-align:center;
+  padding:75px 20px;
+  background:radial-gradient(
+    ellipse at center,
+    #482000,
+    #130700 45%,
+    #000 80%
+  );
+  border-bottom:1px solid var(--border);
+}
+
+.seal{
+  width:170px;
+  height:170px;
+  margin:0 auto 25px;
+  border:5px double var(--orange);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:radial-gradient(circle,#321400,#000);
+  color:var(--orange);
+  box-shadow:0 0 35px rgba(255,121,0,.5);
+}
+
+.seal svg{
+  width:86px;
+  height:86px;
+  stroke:var(--orange);
+  fill:none;
+  stroke-width:1.5;
+}
+
+.eyebrow{
+  color:var(--orange);
+  letter-spacing:4px;
+  font-size:12px;
+  font-weight:900;
+}
+
+.hero h1{
+  color:var(--orange);
+  font-size:clamp(34px,6vw,75px);
+  font-weight:900;
+  line-height:1.15;
+  margin:20px 0;
+}
+
+.hero p{
+  max-width:800px;
+  margin:0 auto 25px;
+  font-size:18px;
+}
+
+.actions{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:25px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(135deg,#ffb366,#ff7900);
+  color:#000;
+  font-weight:900;
+  border:2px solid var(--orange);
+  border-radius:9px;
+  padding:14px 22px;
+  text-align:center;
+  transition:transform .2s,box-shadow .2s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 25px rgba(255,121,0,.45);
+}
+
+.btn-outline{
+  background:#000;
+  color:var(--orange);
+}
+
+.container{
+  max-width:1300px;
+  margin:auto;
+  padding:65px 22px;
+}
+
+.section-title{
+  text-align:center;
+  font-size:clamp(26px,4vw,42px);
+  color:var(--orange);
+  margin-bottom:12px;
+  font-weight:900;
+}
+
+.subtitle{
+  max-width:820px;
+  margin:0 auto 35px;
+  text-align:center;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:15px;
+  margin-bottom:45px;
+}
+
+.stat{
+  padding:22px;
+  text-align:center;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:linear-gradient(145deg,#000,#301400);
+}
+
+.stat strong{
+  display:block;
+  color:var(--orange);
+  font-size:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+
+.card{
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(145deg,#000 35%,#351500);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:26px;
+  transition:transform .2s,border-color .2s;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  border-color:var(--orange);
+}
+
+.form-number{
+  display:inline-flex;
+  align-self:flex-start;
+  padding:10px 18px;
+  border:1px solid var(--orange);
+  border-radius:8px;
+  background:#000;
+  color:var(--orange);
+  font-size:19px;
+  font-weight:900;
+  margin-bottom:18px;
+}
+
+.card h3{
+  color:var(--orange);
+  margin-bottom:12px;
+  font-size:20px;
+}
+
+.card p{
+  flex:1;
+}
+
+.card-actions{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  margin-top:22px;
+}
+
+.card-actions .btn{
+  font-size:12px;
+  padding:11px 12px;
+}
+
+.search-box{
+  max-width:750px;
+  margin:0 auto 30px;
+}
+
+.search-box label{
+  display:block;
+  color:var(--orange);
+  font-weight:900;
+  margin-bottom:10px;
+}
+
+.search-box input{
+  width:100%;
+  background:#000;
+  color:var(--apricot);
+  border:2px solid var(--orange);
+  border-radius:10px;
+  padding:17px;
+}
+
+#searchStatus{
+  text-align:center;
+  margin:15px 0 25px;
+}
+
+.panel{
+  background:linear-gradient(135deg,#000,#301400);
+  border:1px solid var(--border);
+  border-radius:17px;
+  padding:35px;
+  margin-top:30px;
+}
+
+.panel h2{
+  color:var(--orange);
+  margin-bottom:20px;
+}
+
+.resources{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.resource{
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:22px;
+  display:flex;
+  flex-direction:column;
+}
+
+.resource h3{
+  color:var(--orange);
+  margin-bottom:12px;
+}
+
+.resource p{
+  flex:1;
+}
+
+.resource .btn{
+  margin-top:18px;
+  font-size:12px;
+}
+
+.notice{
+  background:#100700;
+  border-left:5px solid var(--orange);
+  padding:22px;
+  margin-top:25px;
+  font-size:14px;
+}
+
+.notice strong{
+  display:block;
+  color:var(--orange);
+  margin-bottom:8px;
+}
+
+.checklist{
+  display:grid;
+  gap:12px;
+}
+
+.check-item{
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:15px;
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  cursor:pointer;
+}
+
+.check-item input{
+  accent-color:var(--orange);
+  width:19px;
+  height:19px;
+  flex-shrink:0;
+  margin-top:4px;
+}
+
+.progress-track{
+  height:10px;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:20px;
+  overflow:hidden;
+  margin:25px 0 12px;
+}
+
+.progress-bar{
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,#ff7900,#ffb366);
+  transition:width .3s;
+}
+
+#checkProgress{
+  text-align:center;
+  color:var(--orange);
+  font-weight:900;
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.field label{
+  font-size:14px;
+  color:var(--orange);
+  font-weight:900;
+}
+
+.field input,
+.field select{
+  width:100%;
+  background:#000;
+  border:1px solid var(--border);
+  color:var(--apricot);
+  padding:14px;
+  border-radius:8px;
+}
+
+.field select option{
+  background:#000;
+  color:var(--apricot);
+}
+
+.ai-panel{
+  text-align:center;
+  border:2px solid var(--orange);
+  box-shadow:0 0 25px rgba(255,121,0,.18);
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+
+.contact-card{
+  padding:24px;
+  text-align:center;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  overflow-wrap:anywhere;
+}
+
+.contact-card h3{
+  color:var(--orange);
+  margin-bottom:10px;
+}
+
+footer{
+  padding:40px 20px;
+  text-align:center;
+  background:#000;
+  border-top:2px solid var(--orange);
+}
+
+footer h3{
+  color:var(--orange);
+  letter-spacing:2px;
+}
+
+footer p{
+  margin-top:10px;
+}
+
+section[id],div[id]{
+  scroll-margin-top:220px;
+}
+
+@media(max-width:850px){
+  .grid,.resources,.stats{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:580px){
+
+  header{
+    position:relative;
+  }
+
+  .header-inner{
+    justify-content:center;
+    text-align:center;
+  }
+
+  .brand h2{
+    font-size:17px;
+  }
+
+  .grid,.resources,.form-grid,.contact-grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero{
+    padding:45px 18px;
+  }
+
+  .panel{
+    padding:22px;
+  }
+
+  .btn{
+    width:100%;
+  }
+
+  section[id],div[id]{
+    scroll-margin-top:20px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  *{
+    transition:none!important;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="header-inner">
+
+<a href="../index.html" class="brand">
+
+<img
+src="/maximax-multi-services.png"
+class="brand-logo"
+alt="MAXIMAX MULTI SERVICES"
+onerror="this.hidden=true">
+
+<div>
+<h2>MAXIMAX MULTI SERVICES</h2>
+<small>BSS1815 PRO-MAX DMP</small>
+</div>
+
+</a>
+
+<div class="languages" aria-label="Language">
+
+<button type="button" class="lang active"
+data-lang="en" aria-pressed="true">ENG</button>
+
+<button type="button" class="lang"
+data-lang="es" aria-pressed="false">ESP</button>
+
+<button type="button" class="lang"
+data-lang="ht" aria-pressed="false">KRE</button>
+
+</div>
+
+</div>
+
+<nav>
+
+<a href="../index.html" data-i18n="home">HOME</a>
+<a href="#immigrationForms">USCIS FORMS</a>
+<a href="#caseTools" data-i18n="caseTools">CASE TOOLS</a>
+<a href="#eoirForms">EOIR + BIA</a>
+<a href="#documents" data-i18n="documents">DOCUMENTS</a>
+<a href="#appointment" data-i18n="appointment">APPOINTMENT</a>
+<a href="/ai-center.html">AI CENTER</a>
+<a href="#contact" data-i18n="contact">CONTACT</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+<div class="seal" aria-hidden="true">
+
+<svg viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="10"/>
+<ellipse cx="12" cy="12" rx="5" ry="10"/>
+<path d="M2 12h20M4 6h16M4 18h16"/>
+</svg>
+
+</div>
+
+<div class="eyebrow" data-i18n="module">
+MODULE 03 — PROFESSIONAL SERVICES
+</div>
+
+<h1 data-i18n="title">IMMIGRATION SERVICES</h1>
+
+<p data-i18n="hero">
+Administrative assistance, immigration document organization,
+official government forms and multilingual digital resources.
+</p>
+
+<div class="actions">
+
+<a href="#immigrationForms" class="btn"
+data-i18n="explore">
+EXPLORE IMMIGRATION FORMS
+</a>
+
+<a href="#appointment" class="btn btn-outline"
+data-i18n="book">
+REQUEST APPOINTMENT
+</a>
+
+</div>
+
+</section>
+
+<section class="container" id="immigrationForms">
+
+<div class="stats">
+
+<div class="stat">
+<strong id="formCount">18</strong>
+<span data-i18n="formCategories">USCIS FORMS</span>
+</div>
+
+<div class="stat">
+<strong>03</strong>
+<span data-i18n="languages">LANGUAGES</span>
+</div>
+
+<div class="stat">
+<strong>AI</strong>
+<span data-i18n="aiSupport">AI ASSISTANCE</span>
+</div>
+
+<div class="stat">
+<strong>24/7</strong>
+<span data-i18n="digital">DIGITAL ACCESS</span>
+</div>
+
+</div>
+
+<h2 class="section-title">
+USCIS IMMIGRATION FORMS CENTER
+</h2>
+
+<p class="subtitle" data-i18n="formsIntro">
+Explore official immigration forms and access
+the corresponding USCIS instructions.
+</p>
+
+<div class="notice">
+
+<strong data-i18n="important">
+IMPORTANT NOTICE
+</strong>
+
+<p data-i18n="legal">
+MAXIMAX MULTI SERVICES is not a law firm.
+We do not provide legal advice, determine immigration eligibility,
+select immigration benefits for clients or represent clients
+before immigration authorities.
+Our services are limited to permitted administrative assistance.
+Consult a licensed immigration attorney or an authorized
+DOJ-accredited representative for legal guidance.
+</p>
+
+</div>
+
+<br>
+
+<div class="search-box">
+
+<label for="formSearch" data-i18n="searchLabel">
+SEARCH IMMIGRATION FORMS
+</label>
+
+<input
+type="search"
+id="formSearch"
+placeholder="I-130, I-485, TPS, Citizenship..."
+autocomplete="off">
+
+</div>
+
+<p id="searchStatus" role="status" aria-live="polite"></p>
+
+<div class="grid" id="formsGrid"></div>
+
+<noscript>
+
+<div class="notice">
+JavaScript is required for the interactive directory.
+Visit the official USCIS website for immigration forms.
+</div>
+
+</noscript>
+
+<div class="actions">
+
+<a href="https://www.uscis.gov/forms/all-forms"
+target="_blank"
+rel="noopener noreferrer"
+class="btn"
+data-i18n="allForms">
+VIEW ALL USCIS FORMS
+</a>
+
+</div>
+
+</section>
+
+<section class="container" id="caseTools">
+
+<h2 class="section-title" data-i18n="caseTitle">
+IMMIGRATION CASE TOOLS
+</h2>
+
+<p class="subtitle" data-i18n="caseIntro">
+Access official government systems directly.
+</p>
+
+<div class="resources" id="resourcesGrid"></div>
+
+</section>
+
+<section class="container" id="eoirForms">
+
+<h2 class="section-title">
+EOIR + BIA
+</h2>
+
+<p class="subtitle" data-i18n="eoirIntro">
+Official immigration court and Board of Immigration Appeals resources.
+</p>
+
+<div class="resources">
+
+<article class="resource">
+
+<h3 data-i18n="courtStatus">
+IMMIGRATION COURT CASE STATUS
+</h3>
+
+<p data-i18n="courtStatusDesc">
+Access the official EOIR Automated Case Information system.
+</p>
+
+<a
+href="https://acis.eoir.justice.gov/"
+target="_blank"
+rel="noopener noreferrer"
+class="btn"
+data-i18n="openOfficial">
+OPEN OFFICIAL WEBSITE
+</a>
+
+</article>
+
+<article class="resource">
+
+<h3>EOIR + BIA FORMS</h3>
+
+<p data-i18n="eoirFormsDesc">
+Access official immigration court and appeals forms.
+</p>
+
+<a
+href="https://www.justice.gov/eoir/forms"
+target="_blank"
+rel="noopener noreferrer"
+class="btn"
+data-i18n="openOfficial">
+OPEN OFFICIAL WEBSITE
+</a>
+
+</article>
+
+<article class="resource">
+
+<h3 data-i18n="legalHelp">LEGAL REPRESENTATION</h3>
+
+<p data-i18n="legalHelpDesc">
+Find authorized immigration legal service providers.
+</p>
+
+<a
+href="https://www.justice.gov/eoir/find-legal-representation"
+target="_blank"
+rel="noopener noreferrer"
+class="btn"
+data-i18n="openOfficial">
+OPEN OFFICIAL WEBSITE
+</a>
+
+</article>
+
+</div>
+
+</section>
+
+<section class="container" id="documents">
+
+<h2 class="section-title" data-i18n="documentTitle">
+IMMIGRATION DOCUMENT CHECKLIST
+</h2>
+
+<p class="subtitle" data-i18n="documentIntro">
+Review the documents that may apply to your case.
+This checklist does not determine eligibility or filing requirements.
+</p>
+
+<div class="panel">
+
+<div class="checklist" id="documentChecklist"></div>
+
+<div class="progress-track">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+<p id="checkProgress" role="status" aria-live="polite"></p>
+
+<div class="actions">
+
+<button
+type="button"
+id="resetChecklist"
+class="btn btn-outline"
+data-i18n="reset">
+RESET CHECKLIST
+</button>
+
+</div>
+
+</div>
+
+<div class="notice">
+
+<strong data-i18n="privacyTitle">
+PROTECT YOUR PERSONAL INFORMATION
+</strong>
+
+<p data-i18n="privacy">
+Never enter your A-Number, Social Security number,
+passport number, USCIS receipt number or confidential
+immigration documents in public chat or unsecured email.
+Use official government websites or an approved secure method.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="appointment">
+
+<h2 class="section-title" data-i18n="appointmentTitle">
+IMMIGRATION APPOINTMENT CENTER
+</h2>
+
+<p class="subtitle" data-i18n="appointmentIntro">
+Request administrative assistance for a form
+you have already identified.
+Appointments require confirmation.
+</p>
+
+<div class="panel">
+
+<form id="appointmentForm">
+
+<div class="form-grid">
+
+<div class="field">
+
+<label for="customerName" data-i18n="name">
+FULL NAME
+</label>
+
+<input
+type="text"
+id="customerName"
+autocomplete="name"
+maxlength="100"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="customerEmail" data-i18n="email">
+EMAIL ADDRESS
+</label>
+
+<input
+type="email"
+id="customerEmail"
+autocomplete="email"
+maxlength="150"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="customerPhone" data-i18n="phone">
+PHONE NUMBER
+</label>
+
+<input
+type="tel"
+id="customerPhone"
+autocomplete="tel"
+maxlength="30">
+
+</div>
+
+<div class="field">
+
+<label for="selectedForm" data-i18n="selectForm">
+SELECT FORM OR SERVICE
+</label>
+
+<select id="selectedForm" required></select>
+
+</div>
+
+<div class="field">
+
+<label for="preferredDate" data-i18n="date">
+PREFERRED APPOINTMENT DATE
+</label>
+
+<input type="date" id="preferredDate">
+
+</div>
+
+<div class="field">
+
+<label for="office" data-i18n="location">
+PREFERRED CONTACT LOCATION
+</label>
+
+<select id="office">
+
+<option value="Orlando, Florida">
+ORLANDO — FLORIDA
+</option>
+
+<option value="Indianapolis, Indiana">
+INDIANAPOLIS — INDIANA
+</option>
+
+<option value="New York">
+NEW YORK
+</option>
+
+</select>
+
+</div>
+
+<div class="field">
+
+<label for="preferredLanguage" data-i18n="language">
+PREFERRED LANGUAGE
+</label>
+
+<select id="preferredLanguage">
+
+<option value="English">ENGLISH</option>
+<option value="Spanish">ESPAÑOL</option>
+<option value="Haitian Creole">KREYÒL</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="actions">
+
+<button type="submit" class="btn"
+data-i18n="sendRequest">
+PREPARE EMAIL REQUEST
+</button>
+
+<a href="tel:+14076405166"
+class="btn btn-outline"
+data-i18n="call">
+CALL CUSTOMER SERVICE
+</a>
+
+</div>
+
+<p id="formStatus"
+role="status"
+aria-live="polite"
+style="text-align:center;margin-top:20px"></p>
+
+</form>
+
+</div>
+
+<div class="panel ai-panel">
+
+<div class="eyebrow">
+BSS1815 PRO-MAX DMP
+</div>
+
+<h2>AI CENTER</h2>
+
+<p data-i18n="aiDescription">
+Access our centralized AI Center for general information,
+official resources and administrative assistance.
+AI does not determine immigration eligibility or provide legal advice.
+</p>
+
+<div class="actions">
+
+<a href="/ai-center.html"
+class="btn"
+data-i18n="openAI">
+OPEN AI CENTER
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container" id="contact">
+
+<h2 class="section-title" data-i18n="contactTitle">
+CONTACT CENTER
+</h2>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+
+<h3>ORLANDO — FLORIDA</h3>
+
+<a href="tel:+14076405166">
+(407) 640-5166
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>INDIANAPOLIS — INDIANA</h3>
+
+<a href="tel:+13175381150">
+(317) 538-1150
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>NEW YORK</h3>
+
+<a href="tel:+15162168494">
+(516) 216-8494
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>EMAIL</h3>
+
+<a href="mailto:bss1815promaxdmp@gmail.com">
+bss1815promaxdmp@gmail.com
+</a>
+
+</div>
+
+</div>
+
+<div class="actions">
+
+<a
+href="https://www.uscis.gov/"
+target="_blank"
+rel="noopener noreferrer"
+class="btn">
+USCIS — OFFICIAL WEBSITE
+</a>
+
+<a href="../index.html"
+class="btn btn-outline"
+data-i18n="back">
+BACK TO MAXIMAX
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<h3>MAXIMAX MULTI SERVICES</h3>
+
+<p>IMMIGRATION SERVICES — MODULE 03</p>
+
+<p>BSS1815 PRO-MAX DMP</p>
+
+<p>DEVAN DEVAN NÈT™</p>
+
+<p>BATI POU JODI A • PARE POU DEMEN</p>
+
+<p>&copy; <span id="currentYear"></span>
+MAXIMAX MULTI SERVICES</p>
+
+</footer>
+
+<script>
+"use strict";
+
+/* =====================================
+   USCIS IMMIGRATION FORMS
+===================================== */
+
+const immigrationForms = [
+
+{
+code:"I-130",
+path:"i-130",
+en:["Family Petition","Petition for an eligible family relationship."],
+es:["Petición Familiar","Petición de relación familiar elegible."],
+ht:["Petisyon Fanmi","Petisyon pou relasyon fanmi ki kalifye."]
+},
+
+{
+code:"I-485",
+path:"i-485",
+en:["Adjustment of Status","Application concerning permanent residence or adjustment of status."],
+es:["Ajuste de Estatus","Solicitud relacionada con residencia permanente."],
+ht:["Ajisteman Estati","Demann ki gen rapò ak rezidans pèmanan."]
+},
+
+{
+code:"I-765",
+path:"i-765",
+en:["Employment Authorization","Application for employment authorization."],
+es:["Permiso de Trabajo","Solicitud de autorización de empleo."],
+ht:["Pèmi Travay","Demann otorizasyon travay."]
+},
+
+{
+code:"I-821",
+path:"i-821",
+en:["Temporary Protected Status","Application concerning TPS. Country designations and eligibility must be verified."],
+es:["Estatus de Protección Temporal","Solicitud relacionada con TPS. Verifique designaciones y elegibilidad."],
+ht:["TPS","Demann ki gen rapò ak TPS. Verifye deziyasyon peyi ak kondisyon yo."]
+},
+
+{
+code:"I-589",
+path:"i-589",
+en:["Asylum","Application for asylum and withholding of removal."],
+es:["Asilo","Solicitud de asilo y suspensión de expulsión."],
+ht:["Azil","Demann azil ak pwoteksyon kont ekspilsyon."]
+},
+
+{
+code:"N-400",
+path:"n-400",
+en:["Naturalization","Application for naturalization."],
+es:["Naturalización","Solicitud de naturalización."],
+ht:["Sitwayènte","Demann natiralizasyon."]
+},
+
+{
+code:"I-90",
+path:"i-90",
+en:["Green Card Replacement","Application to replace a permanent resident card."],
+es:["Reemplazo de Green Card","Solicitud de reemplazo de tarjeta de residencia."],
+ht:["Ranplasman Green Card","Demann ranplasman kat rezidans pèmanan."]
+},
+
+{
+code:"I-131",
+path:"i-131",
+en:["Travel Documents","Application concerning eligible travel and parole documents."],
+es:["Documentos de Viaje","Solicitud relacionada con documentos de viaje y permiso."],
+ht:["Dokiman Vwayaj","Demann ki gen rapò ak dokiman vwayaj ak parole."]
+},
+
+{
+code:"I-864",
+path:"i-864",
+en:["Affidavit of Support","Financial sponsorship documentation."],
+es:["Declaración de Patrocinio","Documentación de patrocinio económico."],
+ht:["Sipò Finansye","Dokiman sipò finansye yon sponsò."]
+},
+
+{
+code:"I-751",
+path:"i-751",
+en:["Removal of Conditions","Petition to remove conditions on residence."],
+es:["Eliminación de Condiciones","Petición para eliminar condiciones de residencia."],
+ht:["Retire Kondisyon Rezidans","Petisyon pou retire kondisyon sou rezidans."]
+},
+
+{
+code:"N-600",
+path:"n-600",
+en:["Certificate of Citizenship","Application for a certificate of citizenship."],
+es:["Certificado de Ciudadanía","Solicitud de certificado de ciudadanía."],
+ht:["Sètifika Sitwayènte","Demann sètifika sitwayènte."]
+},
+
+{
+code:"N-565",
+path:"n-565",
+en:["Replacement Citizenship Document","Application for replacement naturalization or citizenship documentation."],
+es:["Reemplazo de Certificado","Solicitud de reemplazo de documentación de ciudadanía."],
+ht:["Ranplasman Sètifika","Demann ranplasman dokiman natiralizasyon oswa sitwayènte."]
+},
+
+{
+code:"I-129F",
+path:"i-129f",
+en:["Fiancé(e) Petition","Petition concerning a foreign fiancé or fiancée."],
+es:["Petición de Prometido","Petición relacionada con un prometido extranjero."],
+ht:["Petisyon Fiyanse","Petisyon ki gen rapò ak yon fiyanse etranje."]
+},
+
+{
+code:"I-539",
+path:"i-539",
+en:["Nonimmigrant Status","Application to extend or change certain nonimmigrant statuses."],
+es:["Estatus de No Inmigrante","Solicitud para extender o cambiar ciertos estatus."],
+ht:["Estati Non-Imigran","Demann ekstansyon oswa chanjman kèk estati non-imigran."]
+},
+
+{
+code:"I-102",
+path:"i-102",
+en:["Arrival or Departure Record","Application for certain replacement or initial arrival-departure records."],
+es:["Registro de Entrada y Salida","Solicitud de determinados registros de entrada y salida."],
+ht:["Dosye Antre ak Sòti","Demann pou kèk dosye antre ak sòti."]
+},
+
+{
+code:"I-912",
+path:"i-912",
+en:["Fee Waiver Request","Request for a fee waiver where available."],
+es:["Exención de Tarifas","Solicitud de exención de tarifas cuando esté disponible."],
+ht:["Egzanpsyon Frè","Demann pou egzanpsyon frè lè sa disponib."]
+},
+
+{
+code:"I-290B",
+path:"i-290b",
+en:["Appeal or Motion","Notice of appeal or motion for certain USCIS decisions."],
+es:["Apelación o Moción","Aviso de apelación o moción para determinadas decisiones."],
+ht:["Apèl oswa Mosyon","Avi apèl oswa mosyon pou kèk desizyon USCIS."]
+},
+
+{
+code:"G-1145",
+path:"g-1145",
+en:["Electronic Notification","Request for electronic notification of application or petition acceptance."],
+es:["Notificación Electrónica","Solicitud de notificación electrónica de aceptación."],
+ht:["Notifikasyon Elektwonik","Demann notifikasyon elektwonik pou resepsyon dosye."]
+}
+
+];
+
+/* =====================================
+   OFFICIAL GOVERNMENT RESOURCES
+===================================== */
+
+const officialResources = [
+
+{
+url:"https://egov.uscis.gov/casestatus/landing.do",
+en:["USCIS CASE STATUS","Check the status of a USCIS case."],
+es:["ESTADO DEL CASO","Consulte el estado de su caso USCIS."],
+ht:["ESTATI DOSYE USCIS","Verifye estati dosye USCIS ou."]
+},
+
+{
+url:"https://egov.uscis.gov/processing-times/",
+en:["PROCESSING TIMES","View official USCIS processing time information."],
+es:["TIEMPOS DE PROCESAMIENTO","Consulte los tiempos oficiales de procesamiento."],
+ht:["TAN TRETMAN DOSYE","Gade enfòmasyon ofisyèl sou tan tretman dosye."]
+},
+
+{
+url:"https://my.uscis.gov/",
+en:["MY USCIS ACCOUNT","Access the official USCIS online account."],
+es:["MI CUENTA USCIS","Acceda a su cuenta oficial USCIS."],
+ht:["KONT USCIS MWEN","Antre nan kont ofisyèl USCIS ou."]
+},
+
+{
+url:"https://www.uscis.gov/feecalculator",
+en:["USCIS FEE CALCULATOR","Review applicable official filing fees."],
+es:["CALCULADORA DE TARIFAS","Consulte las tarifas oficiales aplicables."],
+ht:["KALKILATÈ FRÈ USCIS","Verifye frè ofisyèl ki aplikab yo."]
+},
+
+{
+url:"https://www.uscis.gov/addresschange",
+en:["CHANGE OF ADDRESS","Review USCIS change-of-address instructions."],
+es:["CAMBIO DE DIRECCIÓN","Consulte instrucciones de cambio de dirección."],
+ht:["CHANJMAN ADRÈS","Gade enstriksyon USCIS pou chanje adrès."]
+},
+
+{
+url:"https://i94.cbp.dhs.gov/",
+en:["I-94 TRAVEL RECORD","Access the official CBP I-94 system."],
+es:["REGISTRO I-94","Acceda al sistema oficial I-94 de CBP."],
+ht:["DOSYE VWAYAJ I-94","Antre nan sistèm ofisyèl I-94 CBP."]
+},
+
+{
+url:"https://www.uscis.gov/humanitarian/temporary-protected-status",
+en:["TPS INFORMATION","Review current country-specific TPS information."],
+es:["INFORMACIÓN TPS","Consulte información TPS actual por país."],
+ht:["ENFÒMASYON TPS","Verifye enfòmasyon TPS aktyèl pou chak peyi."]
+},
+
+{
+url:"https://www.uscis.gov/avoid-scams",
+en:["IMMIGRATION SCAM PREVENTION","Learn how to avoid immigration scams."],
+es:["PREVENCIÓN DE FRAUDE","Aprenda a evitar fraudes de inmigración."],
+ht:["PWOTEKSYON KONT FWOD","Aprann kijan pou evite fwod imigrasyon."]
+},
+
+{
+url:"https://www.uscis.gov/avoid-scams/find-legal-services",
+en:["AUTHORIZED LEGAL SERVICES","Find information about authorized immigration legal services."],
+es:["SERVICIOS LEGALES AUTORIZADOS","Encuentre información sobre servicios legales autorizados."],
+ht:["SÈVIS LEGAL OTORIZE","Jwenn enfòmasyon sou sèvis legal imigrasyon ki otorize."]
+}
+
+];
+
+/* =====================================
+   DOCUMENT CHECKLIST
+===================================== */
+
+const immigrationDocuments = [
+
+{
+en:"Valid identification",
+es:"Identificación válida",
+ht:"Pyès idantite valid"
+},
+
+{
+en:"Passport, if applicable",
+es:"Pasaporte, si corresponde",
+ht:"Paspò, si sa aplikab"
+},
+
+{
+en:"Birth certificate, if applicable",
+es:"Acta de nacimiento, si corresponde",
+ht:"Batistè, si sa aplikab"
+},
+
+{
+en:"Marriage or divorce documents, if applicable",
+es:"Documentos de matrimonio o divorcio",
+ht:"Dokiman maryaj oswa divòs, si sa aplikab"
+},
+
+{
+en:"I-94 arrival record, if applicable",
+es:"Registro I-94, si corresponde",
+ht:"Dosye antre I-94, si sa aplikab"
+},
+
+{
+en:"Previous immigration applications and decisions",
+es:"Solicitudes y decisiones migratorias anteriores",
+ht:"Ansyen demann ak desizyon imigrasyon"
+},
+
+{
+en:"USCIS notices and correspondence",
+es:"Avisos y correspondencia de USCIS",
+ht:"Avi ak lèt USCIS"
+},
+
+{
+en:"Employment authorization documentation, if applicable",
+es:"Documentación de autorización de empleo",
+ht:"Dokiman pèmi travay, si sa aplikab"
+},
+
+{
+en:"Required translations, if applicable",
+es:"Traducciones requeridas, si corresponde",
+ht:"Tradiksyon ki nesesè, si sa aplikab"
+},
+
+{
+en:"Official instructions for your specific form",
+es:"Instrucciones oficiales de su formulario",
+ht:"Enstriksyon ofisyèl pou fòm ou an"
+}
+
+];
+
+/* =====================================
+   LANGUAGE SYSTEM
+===================================== */
+
+const translations = {
+
+en:{
+
+home:"HOME",
+caseTools:"CASE TOOLS",
+documents:"DOCUMENTS",
+appointment:"APPOINTMENT",
+contact:"CONTACT",
+module:"MODULE 03 — PROFESSIONAL SERVICES",
+title:"IMMIGRATION SERVICES",
+hero:"Administrative assistance, immigration document organization, official government forms and multilingual digital resources.",
+explore:"EXPLORE IMMIGRATION FORMS",
+book:"REQUEST APPOINTMENT",
+formCategories:"USCIS FORMS",
+languages:"LANGUAGES",
+aiSupport:"AI ASSISTANCE",
+digital:"DIGITAL ACCESS",
+formsIntro:"Explore official immigration forms and access the corresponding USCIS instructions.",
+important:"IMPORTANT NOTICE",
+legal:"MAXIMAX MULTI SERVICES is not a law firm. We do not provide legal advice, determine immigration eligibility, select immigration benefits for clients or represent clients before immigration authorities. Our services are limited to permitted administrative assistance. Consult a licensed immigration attorney or an authorized DOJ-accredited representative for legal guidance.",
+searchLabel:"SEARCH IMMIGRATION FORMS",
+searchPlaceholder:"I-130, I-485, TPS, Citizenship...",
+results:"FORMS FOUND",
+noResults:"No matching forms. Try another search.",
+openForm:"OPEN OFFICIAL FORM",
+request:"REQUEST ASSISTANCE",
+allForms:"VIEW ALL USCIS FORMS",
+caseTitle:"IMMIGRATION CASE TOOLS",
+caseIntro:"Access official government systems directly.",
+openOfficial:"OPEN OFFICIAL WEBSITE",
+eoirIntro:"Official immigration court and Board of Immigration Appeals resources.",
+courtStatus:"IMMIGRATION COURT CASE STATUS",
+courtStatusDesc:"Access the official EOIR Automated Case Information system.",
+eoirFormsDesc:"Access official immigration court and appeals forms.",
+legalHelp:"LEGAL REPRESENTATION",
+legalHelpDesc:"Find authorized immigration legal service providers.",
+documentTitle:"IMMIGRATION DOCUMENT CHECKLIST",
+documentIntro:"Review the documents that may apply to your case. This checklist does not determine eligibility or filing requirements.",
+reset:"RESET CHECKLIST",
+reviewed:"DOCUMENT ITEMS REVIEWED",
+privacyTitle:"PROTECT YOUR PERSONAL INFORMATION",
+privacy:"Never enter your A-Number, Social Security number, passport number, USCIS receipt number or confidential immigration documents in public chat or unsecured email. Use official government websites or an approved secure method.",
+appointmentTitle:"IMMIGRATION APPOINTMENT CENTER",
+appointmentIntro:"Request administrative assistance for a form you have already identified. Appointments require confirmation.",
+name:"FULL NAME",
+email:"EMAIL ADDRESS",
+phone:"PHONE NUMBER",
+selectForm:"SELECT FORM OR SERVICE",
+choose:"Choose a form or service",
+general:"General administrative assistance",
+date:"PREFERRED APPOINTMENT DATE",
+location:"PREFERRED CONTACT LOCATION",
+language:"PREFERRED LANGUAGE",
+sendRequest:"PREPARE EMAIL REQUEST",
+call:"CALL CUSTOMER SERVICE",
+aiDescription:"Access our centralized AI Center for general information, official resources and administrative assistance. AI does not determine immigration eligibility or provide legal advice.",
+openAI:"OPEN AI CENTER",
+contactTitle:"CONTACT CENTER",
+back:"BACK TO MAXIMAX",
+prepared:"Your email request is prepared. Send it from your email application. Your appointment is not confirmed yet."
+
+},
+
+es:{
+
+home:"INICIO",
+caseTools:"HERRAMIENTAS",
+documents:"DOCUMENTOS",
+appointment:"CITAS",
+contact:"CONTACTO",
+module:"MÓDULO 03 — SERVICIOS PROFESIONALES",
+title:"SERVICIOS DE INMIGRACIÓN",
+hero:"Asistencia administrativa, organización de documentos migratorios, formularios oficiales y recursos digitales multilingües.",
+explore:"EXPLORAR FORMULARIOS",
+book:"SOLICITAR CITA",
+formCategories:"FORMULARIOS USCIS",
+languages:"IDIOMAS",
+aiSupport:"ASISTENCIA IA",
+digital:"ACCESO DIGITAL",
+formsIntro:"Explore formularios oficiales y consulte las instrucciones correspondientes de USCIS.",
+important:"AVISO IMPORTANTE",
+legal:"MAXIMAX MULTI SERVICES no es un bufete de abogados. No ofrecemos asesoramiento legal, determinamos elegibilidad migratoria, seleccionamos beneficios migratorios para clientes ni representamos clientes ante autoridades migratorias. Nuestros servicios se limitan a asistencia administrativa permitida. Consulte a un abogado de inmigración autorizado o representante acreditado por el DOJ.",
+searchLabel:"BUSCAR FORMULARIOS",
+searchPlaceholder:"I-130, I-485, TPS, Ciudadanía...",
+results:"FORMULARIOS ENCONTRADOS",
+noResults:"No hay resultados. Intente otra búsqueda.",
+openForm:"ABRIR FORMULARIO OFICIAL",
+request:"SOLICITAR ASISTENCIA",
+allForms:"VER TODOS LOS FORMULARIOS USCIS",
+caseTitle:"HERRAMIENTAS MIGRATORIAS",
+caseIntro:"Acceda directamente a los sistemas oficiales del gobierno.",
+openOfficial:"ABRIR SITIO OFICIAL",
+eoirIntro:"Recursos oficiales de tribunales de inmigración y apelaciones.",
+courtStatus:"ESTADO DEL CASO JUDICIAL",
+courtStatusDesc:"Acceda al sistema oficial de información de casos EOIR.",
+eoirFormsDesc:"Acceda a formularios oficiales de tribunales y apelaciones.",
+legalHelp:"REPRESENTACIÓN LEGAL",
+legalHelpDesc:"Encuentre proveedores autorizados de servicios legales de inmigración.",
+documentTitle:"LISTA DE DOCUMENTOS MIGRATORIOS",
+documentIntro:"Revise los documentos que puedan corresponder a su caso. Esta lista no determina elegibilidad ni requisitos de presentación.",
+reset:"RESTABLECER LISTA",
+reviewed:"DOCUMENTOS REVISADOS",
+privacyTitle:"PROTEJA SU INFORMACIÓN PERSONAL",
+privacy:"Nunca introduzca números A, Seguro Social, pasaporte, recibos USCIS ni documentos confidenciales en chats públicos o correos no seguros. Utilice sistemas oficiales o métodos seguros aprobados.",
+appointmentTitle:"CENTRO DE CITAS DE INMIGRACIÓN",
+appointmentIntro:"Solicite asistencia administrativa para un formulario previamente identificado. Las citas requieren confirmación.",
+name:"NOMBRE COMPLETO",
+email:"CORREO ELECTRÓNICO",
+phone:"TELÉFONO",
+selectForm:"SELECCIONAR FORMULARIO O SERVICIO",
+choose:"Seleccione un formulario o servicio",
+general:"Asistencia administrativa general",
+date:"FECHA PREFERIDA",
+location:"UBICACIÓN DE CONTACTO PREFERIDA",
+language:"IDIOMA PREFERIDO",
+sendRequest:"PREPARAR SOLICITUD POR CORREO",
+call:"LLAMAR A SERVICIO AL CLIENTE",
+aiDescription:"Acceda al centro IA centralizado para información general, recursos oficiales y asistencia administrativa. La IA no determina elegibilidad ni ofrece asesoramiento legal.",
+openAI:"ABRIR CENTRO IA",
+contactTitle:"CENTRO DE CONTACTO",
+back:"VOLVER A MAXIMAX",
+prepared:"Su solicitud está preparada. Envíela desde su aplicación de correo. Su cita todavía no está confirmada."
+
+},
+
+ht:{
+
+home:"AKÈY",
+caseTools:"ZOUTI DOSYE",
+documents:"DOKIMAN",
+appointment:"RANDEVOU",
+contact:"KONTAK",
+module:"MODIL 03 — SÈVIS PWOFESYONÈL",
+title:"SÈVIS IMIGRASYON",
+hero:"Asistans administratif, òganizasyon dokiman imigrasyon, fòm ofisyèl gouvènman ak resous dijital nan plizyè lang.",
+explore:"DEKOUVRI FÒM IMIGRASYON YO",
+book:"MANDE RANDEVOU",
+formCategories:"FÒM USCIS",
+languages:"LANG",
+aiSupport:"ASISTANS AI",
+digital:"AKSÈ DIJITAL",
+formsIntro:"Dekouvri fòm imigrasyon ofisyèl yo ansanm ak enstriksyon USCIS yo.",
+important:"AVI ENPÒTAN",
+legal:"MAXIMAX MULTI SERVICES pa yon kabinè avoka. Nou pa bay konsèy legal, detèmine kalifikasyon imigrasyon, chwazi benefis imigrasyon pou kliyan oswa reprezante kliyan devan otorite imigrasyon. Nou bay sèlman asistans administratif lalwa pèmèt. Konsilte yon avoka imigrasyon ki gen lisans oswa yon reprezantan DOJ akredite ki otorize.",
+searchLabel:"CHÈCHE FÒM IMIGRASYON",
+searchPlaceholder:"I-130, I-485, TPS, Sitwayènte...",
+results:"FÒM KI JWENN",
+noResults:"Pa gen fòm ki koresponn. Eseye yon lòt rechèch.",
+openForm:"OUVRI FÒM OFISYÈL",
+request:"MANDE ASISTANS",
+allForms:"WÈ TOUT FÒM USCIS YO",
+caseTitle:"ZOUTI DOSYE IMIGRASYON",
+caseIntro:"Antre dirèkteman nan sistèm ofisyèl gouvènman yo.",
+openOfficial:"OUVRI SIT OFISYÈL",
+eoirIntro:"Resous ofisyèl tribinal imigrasyon ak Board of Immigration Appeals.",
+courtStatus:"ESTATI DOSYE TRIBINAL IMIGRASYON",
+courtStatusDesc:"Antre nan sistèm ofisyèl enfòmasyon dosye EOIR.",
+eoirFormsDesc:"Jwenn fòm ofisyèl tribinal imigrasyon ak apèl yo.",
+legalHelp:"REPREZANTASYON LEGAL",
+legalHelpDesc:"Jwenn moun ak òganizasyon ki otorize bay sèvis legal imigrasyon.",
+documentTitle:"LIS DOKIMAN IMIGRASYON",
+documentIntro:"Revize dokiman ki ka aplikab nan dosye ou. Lis sa a pa detèmine kalifikasyon oswa kondisyon pou depoze yon demann.",
+reset:"REKÒMANSE LIS LA",
+reviewed:"DOKIMAN OU REVIZE",
+privacyTitle:"PWOTEJE ENFÒMASYON PÈSONÈL OU",
+privacy:"Pa janm mete A-Number, nimewo Social Security, nimewo paspò, nimewo resi USCIS oswa dokiman imigrasyon konfidansyèl nan chat piblik oswa imèl ki pa sekirize. Sèvi ak sistèm ofisyèl oswa yon metòd sekirize ki apwouve.",
+appointmentTitle:"SANT RANDEVOU IMIGRASYON",
+appointmentIntro:"Mande asistans administratif pou yon fòm ou deja idantifye. Randevou yo bezwen konfimasyon.",
+name:"NON KONPLÈ",
+email:"ADRÈS IMÈL",
+phone:"NIMEWO TELEFÒN",
+selectForm:"CHWAZI FÒM OSWA SÈVIS",
+choose:"Chwazi yon fòm oswa sèvis",
+general:"Asistans administratif jeneral",
+date:"DAT RANDEVOU OU PREFERE",
+location:"ZÒN KONTAK OU PREFERE",
+language:"LANG OU PREFERE",
+sendRequest:"PREPARE DEMANN IMÈL",
+call:"RELE CUSTOMER SERVICE",
+aiDescription:"Antre nan AI CENTER santral nou an pou enfòmasyon jeneral, resous ofisyèl ak asistans administratif. AI pa detèmine kalifikasyon imigrasyon ni bay konsèy legal.",
+openAI:"OUVRI AI CENTER",
+contactTitle:"SANT KONTAK",
+back:"RETOUNEN NAN MAXIMAX",
+prepared:"Demann imèl ou pare. Voye li nan aplikasyon imèl ou. Randevou ou poko konfime."
+
+}
+
+};
+
+/* =====================================
+   APPLICATION STATE
+===================================== */
+
+let currentLanguage = "en";
+
+const checkedDocuments = new Set();
+
+const formsGrid =
+document.getElementById("formsGrid");
+
+const selectedForm =
+document.getElementById("selectedForm");
+
+const formSearch =
+document.getElementById("formSearch");
+
+const checklist =
+document.getElementById("documentChecklist");
+
+/* =====================================
+   CREATE ELEMENTS
+===================================== */
+
+function createElement(tag,className,content){
+
+const element = document.createElement(tag);
+
+if(className){
+element.className = className;
+}
+
+if(content !== undefined){
+element.textContent = content;
+}
+
+return element;
+
+}
+
+function createLink(url,label,outline=false,external=false){
+
+const link = createElement(
+"a",
+outline ? "btn btn-outline" : "btn",
+label
+);
+
+link.href = url;
+
+if(external){
+
+link.target = "_blank";
+link.rel = "noopener noreferrer";
+
+}
+
+return link;
+
+}
+
+/* =====================================
+   SEARCH AND RENDER USCIS FORMS
+===================================== */
+
+function normalizeText(value){
+
+return value
+.toLowerCase()
+.normalize("NFD")
+.replace(/[\u0300-\u036f]/g,"")
+.replace(/[^a-z0-9]/g,"");
+
+}
+
+function renderForms(){
+
+const dictionary =
+translations[currentLanguage];
+
+const query =
+normalizeText(formSearch.value);
+
+formsGrid.replaceChildren();
+
+const filtered = immigrationForms.filter(item=>{
+
+const searchable = normalizeText(
+[
+item.code,
+...item.en,
+...item.es,
+...item.ht
+].join(" ")
+);
+
+return searchable.includes(query);
+
+});
+
+filtered.forEach(item=>{
+
+const content = item[currentLanguage];
+
+const card = createElement("article","card");
+
+const number = createElement(
+"span",
+"form-number",
+item.code
+);
+
+const title = createElement(
+"h3",
+"",
+content[0]
+);
+
+const description = createElement(
+"p",
+"",
+content[1]
+);
+
+const actions = createElement(
+"div",
+"card-actions"
+);
+
+const officialLink = createLink(
+"https://www.uscis.gov/"+item.path,
+dictionary.openForm,
+false,
+true
+);
+
+const requestLink = createLink(
+"#appointment",
+dictionary.request,
+true
+);
+
+requestLink.addEventListener("click",()=>{
+
+selectedForm.value = item.code;
+
+document.getElementById("formStatus")
+.textContent = "";
+
+});
+
+actions.append(
+officialLink,
+requestLink
+);
+
+card.append(
+number,
+title,
+description,
+actions
+);
+
+formsGrid.appendChild(card);
+
+});
+
+document.getElementById("searchStatus")
+.textContent = filtered.length
+? filtered.length+" — "+dictionary.results
+: dictionary.noResults;
+
+}
+
+formSearch.addEventListener(
+"input",
+renderForms
+);
+
+/* =====================================
+   APPOINTMENT FORM OPTIONS
+===================================== */
+
+function renderFormOptions(){
+
+const previous = selectedForm.value;
+
+const dictionary =
+translations[currentLanguage];
+
+selectedForm.replaceChildren();
+
+const placeholder =
+new Option(dictionary.choose,"");
+
+placeholder.disabled = true;
+
+selectedForm.add(placeholder);
+
+selectedForm.add(
+new Option(dictionary.general,"general")
+);
+
+immigrationForms.forEach(item=>{
+
+selectedForm.add(
+
+new Option(
+item.code+" — "+item[currentLanguage][0],
+item.code
+)
+
+);
+
+});
+
+selectedForm.value = previous;
+
+if(selectedForm.selectedIndex < 0){
+
+selectedForm.value = "";
+
+}
+
+}
+
+/* =====================================
+   OFFICIAL RESOURCES
+===================================== */
+
+function renderResources(){
+
+const grid =
+document.getElementById("resourcesGrid");
+
+grid.replaceChildren();
+
+officialResources.forEach(item=>{
+
+const content =
+item[currentLanguage];
+
+const card =
+createElement("article","resource");
+
+const title =
+createElement("h3","",content[0]);
+
+const description =
+createElement("p","",content[1]);
+
+const link = createLink(
+item.url,
+translations[currentLanguage].openOfficial,
+false,
+true
+);
+
+card.append(
+title,
+description,
+link
+);
+
+grid.appendChild(card);
+
+});
+
+}
+
+/* =====================================
+   DOCUMENT CHECKLIST
+===================================== */
+
+function renderChecklist(){
+
+checklist.replaceChildren();
+
+immigrationDocuments.forEach((item,index)=>{
+
+const label =
+createElement("label","check-item");
+
+const checkbox =
+document.createElement("input");
+
+checkbox.type = "checkbox";
+
+checkbox.checked =
+checkedDocuments.has(index);
+
+const text = createElement(
+"span",
+"",
+item[currentLanguage]
+);
+
+checkbox.addEventListener("change",()=>{
+
+if(checkbox.checked){
+
+checkedDocuments.add(index);
+
+}else{
+
+checkedDocuments.delete(index);
+
+}
+
+updateProgress();
+
+});
+
+label.append(
+checkbox,
+text
+);
+
+checklist.appendChild(label);
+
+});
+
+updateProgress();
+
+}
+
+function updateProgress(){
+
+const total =
+immigrationDocuments.length;
+
+const completed =
+checkedDocuments.size;
+
+document.getElementById("progressBar")
+.style.width =
+(completed/total*100)+"%";
+
+document.getElementById("checkProgress")
+.textContent =
+completed+" / "+total+
+" — "+
+translations[currentLanguage].reviewed;
+
+}
+
+document.getElementById("resetChecklist")
+.addEventListener("click",()=>{
+
+checkedDocuments.clear();
+
+renderChecklist();
+
+});
+
+/* =====================================
+   LANGUAGE SWITCHING
+===================================== */
+
+function setLanguage(language){
+
+if(!Object.prototype.hasOwnProperty.call(
+translations,
+language
+)) return;
+
+currentLanguage = language;
+
+document.documentElement.lang =
+language;
+
+const dictionary =
+translations[language];
+
+document.querySelectorAll("[data-i18n]")
+.forEach(element=>{
+
+const key =
+element.dataset.i18n;
+
+if(dictionary[key] !== undefined){
+
+element.textContent =
+dictionary[key];
+
+}
+
+});
+
+document.querySelectorAll(".lang")
+.forEach(button=>{
+
+const active =
+button.dataset.lang === language;
+
+button.classList.toggle(
+"active",
+active
+);
+
+button.setAttribute(
+"aria-pressed",
+String(active)
+);
+
+});
+
+formSearch.placeholder =
+dictionary.searchPlaceholder;
+
+document.getElementById("preferredLanguage")
+.value = {
+
+en:"English",
+es:"Spanish",
+ht:"Haitian Creole"
+
+}[language];
+
+try{
+
+localStorage.setItem(
+"maximaxLanguage",
+language
+);
+
+}catch(error){}
+
+document.getElementById("formStatus")
+.textContent = "";
+
+renderFormOptions();
+
+renderForms();
+
+renderResources();
+
+renderChecklist();
+
+}
+
+document.querySelectorAll(".lang")
+.forEach(button=>{
+
+button.addEventListener("click",()=>{
+
+setLanguage(
+button.dataset.lang
+);
+
+});
+
+});
+
+/* =====================================
+   APPOINTMENT DATE
+===================================== */
+
+const now = new Date();
+
+document.getElementById("preferredDate")
+.min =
+
+now.getFullYear()+"-"+
+
+String(
+now.getMonth()+1
+).padStart(2,"0")+"-"+
+
+String(
+now.getDate()
+).padStart(2,"0");
+
+/* =====================================
+   APPOINTMENT REQUEST
+===================================== */
+
+document.getElementById("appointmentForm")
+.addEventListener("submit",event=>{
+
+event.preventDefault();
+
+if(!event.currentTarget.reportValidity()){
+
+return;
+
+}
+
+const value = id =>
+
+document.getElementById(id)
+.value.trim();
+
+const selection =
+value("selectedForm");
+
+let serviceName = "";
+
+if(selection === "general"){
+
+serviceName =
+"General administrative assistance";
+
+}else{
+
+const item = immigrationForms.find(
+form=>form.code === selection
+);
+
+if(!item) return;
+
+serviceName =
+item.code+" — "+item.en[0];
+
+}
+
+const subject =
+"MAXIMAX — IMMIGRATION SERVICES APPOINTMENT";
+
+const body = [
+
+"MAXIMAX MULTI SERVICES",
+"IMMIGRATION SERVICES — MODULE 03",
+"",
+"ADMINISTRATIVE ASSISTANCE REQUEST",
+"",
+"Name: "+value("customerName"),
+"Email: "+value("customerEmail"),
+"Phone: "+(
+value("customerPhone") ||
+"Not provided"
+),
+"Form or service: "+serviceName,
+"Preferred Date: "+(
+value("preferredDate") ||
+"Flexible"
+),
+"Preferred Location: "+value("office"),
+"Preferred Language: "+value("preferredLanguage"),
+"",
+"Please contact me to confirm availability",
+"and applicable administrative service fees.",
+"",
+"No sensitive immigration documents are attached.",
+"",
+"Thank you."
+
+].join("\n");
+
+document.getElementById("formStatus")
+.textContent =
+translations[currentLanguage].prepared;
+
+window.location.href =
+
+"mailto:bss1815promaxdmp@gmail.com"+
+
+"?subject="+encodeURIComponent(subject)+
+
+"&body="+encodeURIComponent(body);
+
+});
+
+/* =====================================
+   INITIALIZATION
+===================================== */
+
+document.getElementById("currentYear")
+.textContent =
+now.getFullYear();
+
+document.getElementById("formCount")
+.textContent =
+immigrationForms.length;
+
+let savedLanguage = "en";
+
+try{
+
+savedLanguage =
+localStorage.getItem("maximaxLanguage") ||
+"en";
+
+}catch(error){}
+
+setLanguage(
+
+Object.prototype.hasOwnProperty.call(
+translations,
+savedLanguage
+)
+? savedLanguage
+: "en"
+
+);
+
+</script>
+
+</body>
+</html>
