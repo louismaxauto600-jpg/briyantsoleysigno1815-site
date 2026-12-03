@@ -1,0 +1,2312 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<meta name="google" content="notranslate">
+<meta name="description" content="MAXIMAX MULTI SERVICES — Insurance Services Center.">
+<title>INSURANCE | MAXIMAX MULTI SERVICES</title>
+
+<style>
+:root{
+  --orange:#ff7900;
+  --apricot:#ffb366;
+  --black:#000;
+  --border:rgba(255,121,0,.45);
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  color-scheme:dark;
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:linear-gradient(135deg,#000 30%,#241000 65%,#000);
+  color:var(--apricot);
+  min-height:100vh;
+  line-height:1.6;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+button,input,select{
+  font:inherit;
+}
+
+button{
+  cursor:pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible{
+  outline:3px solid var(--apricot);
+  outline-offset:4px;
+}
+
+header{
+  background:#000;
+  border-bottom:2px solid var(--orange);
+  padding:16px 5%;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.header-inner{
+  max-width:1350px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.brand-logo{
+  width:72px;
+  height:72px;
+  border-radius:50%;
+  object-fit:contain;
+  background:#000;
+  border:2px solid var(--orange);
+  box-shadow:0 0 22px rgba(255,121,0,.4);
+}
+
+.brand h2{
+  color:var(--orange);
+  font-size:20px;
+  font-weight:900;
+}
+
+.brand small{
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.languages{
+  display:flex;
+  gap:7px;
+}
+
+.lang{
+  background:#000;
+  color:var(--apricot);
+  border:1px solid var(--orange);
+  border-radius:7px;
+  padding:9px 14px;
+  font-weight:900;
+}
+
+.lang.active{
+  background:var(--orange);
+  color:#000;
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  padding-top:16px;
+}
+
+nav a{
+  padding:8px 16px;
+  border:1px solid var(--border);
+  border-radius:6px;
+  font-size:13px;
+  font-weight:900;
+}
+
+nav a:hover{
+  background:var(--orange);
+  color:#000;
+}
+
+.hero{
+  text-align:center;
+  padding:75px 20px;
+  background:radial-gradient(
+    ellipse at center,
+    #482000,
+    #130700 45%,
+    #000 80%
+  );
+  border-bottom:1px solid var(--border);
+}
+
+.seal{
+  width:170px;
+  height:170px;
+  margin:0 auto 25px;
+  display:grid;
+  place-items:center;
+  border:5px double var(--orange);
+  border-radius:50%;
+  background:radial-gradient(circle,#321400,#000);
+  box-shadow:0 0 35px rgba(255,121,0,.5);
+}
+
+.seal svg{
+  width:85px;
+  height:85px;
+  fill:none;
+  stroke:var(--orange);
+  stroke-width:1.5;
+}
+
+.eyebrow{
+  color:var(--orange);
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:4px;
+}
+
+.hero h1{
+  color:var(--orange);
+  font-size:clamp(38px,7vw,80px);
+  font-weight:900;
+  line-height:1.15;
+  margin:20px 0;
+}
+
+.hero h2{
+  font-size:clamp(18px,3vw,28px);
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:800px;
+  margin:0 auto 25px;
+  font-size:18px;
+}
+
+.actions{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:25px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(135deg,#ffb366,#ff7900);
+  color:#000;
+  border:2px solid var(--orange);
+  border-radius:9px;
+  padding:14px 22px;
+  font-weight:900;
+  text-align:center;
+  transition:transform .2s,box-shadow .2s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 25px rgba(255,121,0,.45);
+}
+
+.btn-outline{
+  background:#000;
+  color:var(--orange);
+}
+
+.container{
+  max-width:1300px;
+  margin:auto;
+  padding:60px 22px;
+}
+
+.section-title{
+  color:var(--orange);
+  font-size:clamp(26px,4vw,42px);
+  text-align:center;
+  margin-bottom:12px;
+  font-weight:900;
+}
+
+.subtitle{
+  max-width:820px;
+  margin:0 auto 35px;
+  text-align:center;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:15px;
+  margin-bottom:45px;
+}
+
+.stat{
+  text-align:center;
+  padding:22px;
+  background:linear-gradient(145deg,#000,#301400);
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+.stat strong{
+  display:block;
+  color:var(--orange);
+  font-size:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+
+.card{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:28px;
+  background:linear-gradient(145deg,#000 35%,#351500);
+  border:1px solid var(--border);
+  border-radius:15px;
+  transition:transform .2s,border-color .2s;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  border-color:var(--orange);
+}
+
+.card-number{
+  color:var(--orange);
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:3px;
+}
+
+.card-icon{
+  width:68px;
+  height:68px;
+  display:grid;
+  place-items:center;
+  background:#000;
+  border:1px solid var(--orange);
+  border-radius:12px;
+  font-size:18px;
+  font-weight:900;
+  color:var(--orange);
+  margin:16px 0;
+}
+
+.card h3{
+  color:var(--orange);
+  font-size:21px;
+  margin-bottom:12px;
+}
+
+.card p{
+  flex:1;
+}
+
+.card .btn{
+  margin-top:22px;
+  padding:11px 17px;
+  font-size:12px;
+}
+
+.panel{
+  background:linear-gradient(135deg,#000,#301400);
+  border:1px solid var(--border);
+  border-radius:17px;
+  padding:35px;
+  margin-top:30px;
+}
+
+.panel h2{
+  color:var(--orange);
+  margin-bottom:20px;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.step{
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:22px;
+}
+
+.step strong{
+  display:block;
+  color:var(--orange);
+  font-size:30px;
+}
+
+.step h3{
+  margin:10px 0;
+}
+
+.checklist{
+  display:grid;
+  gap:12px;
+}
+
+.check-item{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:15px;
+  cursor:pointer;
+}
+
+.check-item input{
+  accent-color:var(--orange);
+  width:19px;
+  height:19px;
+  flex-shrink:0;
+  margin-top:4px;
+}
+
+.progress-track{
+  height:10px;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:20px;
+  overflow:hidden;
+  margin:25px 0 12px;
+}
+
+.progress-bar{
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,#ff7900,#ffb366);
+  transition:width .3s;
+}
+
+#checkProgress{
+  color:var(--orange);
+  font-weight:900;
+  text-align:center;
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.field label{
+  color:var(--orange);
+  font-size:14px;
+  font-weight:900;
+}
+
+.field input,
+.field select{
+  width:100%;
+  background:#000;
+  color:var(--apricot);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:14px;
+  color-scheme:dark;
+}
+
+.field select option{
+  background:#000;
+  color:var(--apricot);
+}
+
+.ai-panel{
+  text-align:center;
+  border:2px solid var(--orange);
+  box-shadow:0 0 25px rgba(255,121,0,.18);
+}
+
+.notice{
+  background:#100700;
+  border-left:5px solid var(--orange);
+  padding:22px;
+  margin-top:25px;
+  font-size:14px;
+}
+
+.notice strong{
+  color:var(--orange);
+  display:block;
+  margin-bottom:8px;
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+
+.contact-card{
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:24px;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+
+.contact-card h3{
+  color:var(--orange);
+  margin-bottom:10px;
+}
+
+.resources{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.resource{
+  display:flex;
+  flex-direction:column;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:22px;
+}
+
+.resource h3{
+  color:var(--orange);
+  margin-bottom:12px;
+}
+
+.resource p{
+  flex:1;
+}
+
+.resource .btn{
+  margin-top:18px;
+  font-size:12px;
+}
+
+footer{
+  background:#000;
+  border-top:2px solid var(--orange);
+  text-align:center;
+  padding:40px 20px;
+}
+
+footer h3{
+  color:var(--orange);
+  letter-spacing:2px;
+}
+
+footer p{
+  margin-top:10px;
+}
+
+section[id]{
+  scroll-margin-top:220px;
+}
+
+@media(max-width:850px){
+
+  .grid,.stats,.resources{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .steps{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:580px){
+
+  header{
+    position:relative;
+  }
+
+  .header-inner{
+    justify-content:center;
+    text-align:center;
+  }
+
+  .brand h2{
+    font-size:17px;
+  }
+
+  .grid,
+  .resources,
+  .form-grid,
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero{
+    padding:45px 18px;
+  }
+
+  .panel{
+    padding:22px;
+  }
+
+  .btn{
+    width:100%;
+  }
+
+  section[id]{
+    scroll-margin-top:20px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  *{
+    transition:none!important;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="header-inner">
+
+<a href="../index.html" class="brand">
+
+<img
+src="/maximax-multi-services.png"
+class="brand-logo"
+alt="MAXIMAX MULTI SERVICES"
+onerror="this.hidden=true">
+
+<div>
+<h2>MAXIMAX MULTI SERVICES</h2>
+<small>BSS1815 PRO-MAX DMP</small>
+</div>
+
+</a>
+
+<div class="languages" aria-label="Language">
+
+<button type="button"
+class="lang active"
+data-lang="en"
+aria-pressed="true">ENG</button>
+
+<button type="button"
+class="lang"
+data-lang="es"
+aria-pressed="false">ESP</button>
+
+<button type="button"
+class="lang"
+data-lang="ht"
+aria-pressed="false">KRE</button>
+
+</div>
+
+</div>
+
+<nav>
+
+<a href="../index.html" data-i18n="home">HOME</a>
+<a href="#services" data-i18n="services">INSURANCE</a>
+<a href="#documents" data-i18n="documents">DOCUMENTS</a>
+<a href="#quote" data-i18n="quote">GET A QUOTE</a>
+<a href="#resources" data-i18n="resources">RESOURCES</a>
+<a href="/ai-center.html">AI CENTER</a>
+<a href="#contact" data-i18n="contact">CONTACT</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+<div class="seal" aria-hidden="true">
+
+<svg viewBox="0 0 24 24">
+<path d="M12 2L21 6V12C21 17 16 21 12 23C8 21 3 17 3 12V6Z"/>
+<path d="M7 12L10 15L17 8"/>
+</svg>
+
+</div>
+
+<div class="eyebrow" data-i18n="module">
+MODULE 05 — PROFESSIONAL SERVICES
+</div>
+
+<h1 data-i18n="title">INSURANCE SERVICES</h1>
+
+<h2 data-i18n="heroTitle">
+PROTECT YOUR LIFE. PROTECT YOUR FUTURE.
+</h2>
+
+<p data-i18n="heroDescription">
+Explore insurance coverage options for yourself,
+your family, your home, your vehicle and your business.
+Connect with appropriately licensed insurance professionals.
+</p>
+
+<div class="actions">
+
+<a href="#services"
+class="btn"
+data-i18n="explore">
+EXPLORE INSURANCE SERVICES
+</a>
+
+<a href="#quote"
+class="btn btn-outline"
+data-i18n="requestQuote">
+REQUEST A QUOTE
+</a>
+
+</div>
+
+</section>
+
+<section class="container" id="services">
+
+<div class="stats">
+
+<div class="stat">
+<strong>09</strong>
+<span data-i18n="categories">INSURANCE CATEGORIES</span>
+</div>
+
+<div class="stat">
+<strong>03</strong>
+<span data-i18n="languages">LANGUAGES</span>
+</div>
+
+<div class="stat">
+<strong>AI</strong>
+<span data-i18n="aiSupport">AI ASSISTANCE</span>
+</div>
+
+<div class="stat">
+<strong>24/7</strong>
+<span data-i18n="digital">DIGITAL ACCESS</span>
+</div>
+
+</div>
+
+<h2 class="section-title" data-i18n="ourServices">
+OUR INSURANCE SERVICES
+</h2>
+
+<p class="subtitle" data-i18n="serviceIntro">
+Select an insurance category to request information
+and contact a qualified insurance professional.
+</p>
+
+<div class="grid" id="serviceGrid"></div>
+
+<noscript>
+
+<div class="notice">
+Enable JavaScript to use the interactive insurance directory.
+You may also contact our center by telephone or email.
+</div>
+
+</noscript>
+
+<div class="panel">
+
+<h2 data-i18n="process">HOW IT WORKS</h2>
+
+<div class="steps">
+
+<div class="step">
+
+<strong>01</strong>
+
+<h3 data-i18n="step1">
+Choose Your Coverage
+</h3>
+
+<p data-i18n="step1d">
+Select the insurance category you want to explore.
+</p>
+
+</div>
+
+<div class="step">
+
+<strong>02</strong>
+
+<h3 data-i18n="step2">
+Request Information
+</h3>
+
+<p data-i18n="step2d">
+Provide basic contact information for a consultation.
+</p>
+
+</div>
+
+<div class="step">
+
+<strong>03</strong>
+
+<h3 data-i18n="step3">
+Consult A Licensed Professional
+</h3>
+
+<p data-i18n="step3d">
+Review available coverage, premiums, limitations
+and eligibility with an appropriately licensed professional.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="notice">
+
+<strong data-i18n="important">
+IMPORTANT INSURANCE NOTICE
+</strong>
+
+<p data-i18n="legal">
+Insurance products and availability vary by state,
+carrier and individual circumstances.
+Insurance solicitation, recommendations and sales
+must be handled by appropriately licensed professionals
+where required.
+Submitting a request does not create coverage,
+guarantee approval or constitute an insurance contract.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="documents">
+
+<h2 class="section-title" data-i18n="documentTitle">
+INSURANCE DOCUMENT CHECKLIST
+</h2>
+
+<p class="subtitle" data-i18n="documentIntro">
+Review the documents that may apply to your selected
+insurance category. Requirements vary by product and carrier.
+</p>
+
+<div class="panel">
+
+<div class="checklist" id="documentChecklist"></div>
+
+<div class="progress-track" aria-hidden="true">
+
+<div class="progress-bar" id="progressBar"></div>
+
+</div>
+
+<p id="checkProgress"
+role="status"
+aria-live="polite"></p>
+
+<div class="actions">
+
+<button type="button"
+class="btn btn-outline"
+id="resetChecklist"
+data-i18n="reset">
+RESET CHECKLIST
+</button>
+
+</div>
+
+</div>
+
+<div class="notice">
+
+<strong data-i18n="privacyTitle">
+PROTECT YOUR PERSONAL INFORMATION
+</strong>
+
+<p data-i18n="privacy">
+Do not submit Social Security numbers, medical records,
+driver license numbers, financial account information
+or confidential insurance documents through public chat
+or unsecured email.
+Use a secure submission method approved by your provider.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="quote">
+
+<h2 class="section-title" data-i18n="quoteTitle">
+INSURANCE QUOTE REQUEST CENTER
+</h2>
+
+<p class="subtitle" data-i18n="quoteIntro">
+Complete this basic request to be contacted about
+insurance options. This is not an instant quote,
+insurance application or confirmation of coverage.
+</p>
+
+<div class="panel">
+
+<form id="quoteForm">
+
+<div class="form-grid">
+
+<div class="field">
+
+<label for="customerName" data-i18n="name">
+FULL NAME
+</label>
+
+<input
+type="text"
+id="customerName"
+autocomplete="name"
+maxlength="100"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="customerEmail" data-i18n="email">
+EMAIL ADDRESS
+</label>
+
+<input
+type="email"
+id="customerEmail"
+autocomplete="email"
+maxlength="150"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="customerPhone" data-i18n="phone">
+PHONE NUMBER
+</label>
+
+<input
+type="tel"
+id="customerPhone"
+autocomplete="tel"
+maxlength="30"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="insuranceType" data-i18n="selectInsurance">
+SELECT INSURANCE TYPE
+</label>
+
+<select id="insuranceType" required></select>
+
+</div>
+
+<div class="field">
+
+<label for="coverageType" data-i18n="coverage">
+COVERAGE FOR
+</label>
+
+<select id="coverageType">
+
+<option value="Individual"
+data-i18n="individual">Individual</option>
+
+<option value="Family"
+data-i18n="family">Family</option>
+
+<option value="Business"
+data-i18n="business">Business</option>
+
+<option value="Other"
+data-i18n="other">Other</option>
+
+</select>
+
+</div>
+
+<div class="field">
+
+<label for="customerState" data-i18n="state">
+STATE OF RESIDENCE OR RISK
+</label>
+
+<input
+type="text"
+id="customerState"
+autocomplete="address-level1"
+maxlength="40"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="zipCode" data-i18n="zip">
+ZIP CODE
+</label>
+
+<input
+type="text"
+id="zipCode"
+inputmode="numeric"
+autocomplete="postal-code"
+pattern="[0-9]{5}"
+maxlength="5"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="preferredDate" data-i18n="date">
+PREFERRED CONTACT DATE
+</label>
+
+<input type="date" id="preferredDate">
+
+</div>
+
+<div class="field">
+
+<label for="office" data-i18n="location">
+PREFERRED CONTACT LOCATION
+</label>
+
+<select id="office">
+
+<option value="Orlando, Florida">
+ORLANDO — FLORIDA
+</option>
+
+<option value="Indianapolis, Indiana">
+INDIANAPOLIS — INDIANA
+</option>
+
+<option value="New York">
+NEW YORK
+</option>
+
+</select>
+
+</div>
+
+<div class="field">
+
+<label for="preferredLanguage" data-i18n="language">
+PREFERRED LANGUAGE
+</label>
+
+<select id="preferredLanguage">
+
+<option value="English">ENGLISH</option>
+<option value="Spanish">ESPAÑOL</option>
+<option value="Haitian Creole">KREYÒL</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div style="margin-top:25px">
+
+<label class="check-item">
+
+<input type="checkbox" id="contactConsent" required>
+
+<span data-i18n="consent">
+I agree to share this basic contact information
+with MAXIMAX MULTI SERVICES to respond to my
+insurance information request.
+</span>
+
+</label>
+
+</div>
+
+<div class="actions">
+
+<button type="submit"
+class="btn"
+data-i18n="sendRequest">
+PREPARE QUOTE REQUEST
+</button>
+
+<a href="tel:+14076405166"
+class="btn btn-outline"
+data-i18n="call">
+CALL CUSTOMER SERVICE
+</a>
+
+</div>
+
+<p id="formStatus"
+role="status"
+aria-live="polite"
+style="text-align:center;margin-top:20px"></p>
+
+</form>
+
+</div>
+
+<div class="panel ai-panel">
+
+<div class="eyebrow">
+BSS1815 PRO-MAX DMP
+</div>
+
+<h2>AI CENTER</h2>
+
+<p data-i18n="aiDescription">
+Access our centralized AI Center for general insurance
+information and help locating appropriate resources.
+AI does not issue insurance policies, calculate binding
+premiums or replace a licensed insurance professional.
+</p>
+
+<div class="actions">
+
+<a href="/ai-center.html"
+class="btn"
+data-i18n="openAI">
+OPEN AI CENTER
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container" id="resources">
+
+<h2 class="section-title" data-i18n="resourceTitle">
+OFFICIAL INSURANCE RESOURCES
+</h2>
+
+<p class="subtitle" data-i18n="resourceIntro">
+Access official insurance and consumer information.
+</p>
+
+<div class="resources" id="resourcesGrid"></div>
+
+</section>
+
+<section class="container" id="contact">
+
+<h2 class="section-title" data-i18n="contactTitle">
+CONTACT CENTER
+</h2>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+
+<h3>ORLANDO — FLORIDA</h3>
+
+<a href="tel:+14076405166">
+(407) 640-5166
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>INDIANAPOLIS — INDIANA</h3>
+
+<a href="tel:+13175381150">
+(317) 538-1150
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>NEW YORK</h3>
+
+<a href="tel:+15162168494">
+(516) 216-8494
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>EMAIL</h3>
+
+<a href="mailto:bss1815promaxdmp@gmail.com">
+bss1815promaxdmp@gmail.com
+</a>
+
+</div>
+
+</div>
+
+<div class="actions">
+
+<a href="../index.html"
+class="btn btn-outline"
+data-i18n="back">
+BACK TO MAXIMAX
+</a>
+
+<a href="/index.html"
+class="btn">
+BSS1815 PRO-MAX DMP
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<h3>MAXIMAX MULTI SERVICES</h3>
+
+<p>INSURANCE SERVICES — MODULE 05</p>
+
+<p>BSS1815 PRO-MAX DMP</p>
+
+<p>DEVAN DEVAN NÈT™</p>
+
+<p>BATI POU JODI A • PARE POU DEMEN</p>
+
+<p>
+&copy; <span id="currentYear"></span>
+MAXIMAX MULTI SERVICES
+</p>
+
+</footer>
+
+<script>
+"use strict";
+
+/* ========================================
+   INSURANCE SERVICES
+======================================== */
+
+const insuranceServices = [
+
+{
+id:"life",
+icon:"LIFE",
+en:[
+"Life Insurance",
+"Explore life insurance options designed to provide financial protection for beneficiaries."
+],
+es:[
+"Seguro de Vida",
+"Explore opciones de seguro de vida para la protección financiera de los beneficiarios."
+],
+ht:[
+"Asirans Vi",
+"Dekouvri opsyon asirans vi pou pwoteksyon finansye benefisyè ou yo."
+]
+},
+
+{
+id:"health",
+icon:"HEALTH",
+en:[
+"Health Insurance",
+"Explore medical coverage options for individuals and families."
+],
+es:[
+"Seguro Médico",
+"Explore opciones de cobertura médica para individuos y familias."
+],
+ht:[
+"Asirans Sante",
+"Dekouvri opsyon pwoteksyon medikal pou moun ak fanmi."
+]
+},
+
+{
+id:"auto",
+icon:"AUTO",
+en:[
+"Auto Insurance",
+"Request information about vehicle insurance and available coverage options."
+],
+es:[
+"Seguro de Automóvil",
+"Solicite información sobre seguros de vehículos y opciones de cobertura."
+],
+ht:[
+"Asirans Machin",
+"Mande enfòmasyon sou asirans machin ak opsyon pwoteksyon ki disponib."
+]
+},
+
+{
+id:"home",
+icon:"HOME",
+en:[
+"Homeowners Insurance",
+"Explore insurance coverage for homes and personal property, subject to policy terms."
+],
+es:[
+"Seguro de Vivienda",
+"Explore cobertura para viviendas y bienes personales según los términos de la póliza."
+],
+ht:[
+"Asirans Kay",
+"Dekouvri pwoteksyon pou kay ak byen pèsonèl selon kondisyon kontra asirans lan."
+]
+},
+
+{
+id:"renters",
+icon:"RENT",
+en:[
+"Renters Insurance",
+"Explore protection for personal belongings and eligible liability risks while renting."
+],
+es:[
+"Seguro para Inquilinos",
+"Explore protección para pertenencias personales y riesgos de responsabilidad aplicables."
+],
+ht:[
+"Asirans Lokatè",
+"Dekouvri pwoteksyon pou byen pèsonèl ak risk responsabilite ki aplikab pandan ou lwe kay."
+]
+},
+
+{
+id:"commercial",
+icon:"BIZ",
+en:[
+"Commercial Insurance",
+"Request information about insurance coverage options for businesses."
+],
+es:[
+"Seguro Comercial",
+"Solicite información sobre opciones de seguros para empresas."
+],
+ht:[
+"Asirans Komèsyal",
+"Mande enfòmasyon sou opsyon asirans pou biznis."
+]
+},
+
+{
+id:"property",
+icon:"P&C",
+en:[
+"Property & Casualty Insurance",
+"Explore property protection and liability coverage with a licensed insurance professional."
+],
+es:[
+"Seguro de Propiedad y Responsabilidad",
+"Explore protección de propiedades y responsabilidad con un profesional autorizado."
+],
+ht:[
+"Asirans Property & Casualty",
+"Dekouvri pwoteksyon byen ak responsabilite avèk yon pwofesyonèl asirans ki gen lisans."
+]
+},
+
+{
+id:"medicare",
+icon:"MED",
+en:[
+"Medicare Information",
+"Access general Medicare information and official resources for personalized assistance."
+],
+es:[
+"Información de Medicare",
+"Acceda a información general y recursos oficiales de Medicare."
+],
+ht:[
+"Enfòmasyon Medicare",
+"Jwenn enfòmasyon jeneral sou Medicare ak resous ofisyèl pou asistans."
+]
+},
+
+{
+id:"dental-vision",
+icon:"D&V",
+en:[
+"Dental & Vision Insurance",
+"Explore available insurance options for dental care and vision services."
+],
+es:[
+"Seguro Dental y de Visión",
+"Explore opciones de cobertura dental y de servicios de visión."
+],
+ht:[
+"Asirans Dan ak Je",
+"Dekouvri opsyon asirans pou swen dan ak sèvis je."
+]
+}
+
+];
+
+/* ========================================
+   DOCUMENT CHECKLIST
+======================================== */
+
+const insuranceDocuments = [
+
+{
+en:"Valid identification, if required",
+es:"Identificación válida, si es requerida",
+ht:"Pyès idantite valid, si sa nesesè"
+},
+
+{
+en:"Current address and ZIP code",
+es:"Dirección actual y código postal",
+ht:"Adrès aktyèl ak ZIP code"
+},
+
+{
+en:"Basic household information, if applicable",
+es:"Información básica del hogar, si corresponde",
+ht:"Enfòmasyon debaz sou fanmi, si sa aplikab"
+},
+
+{
+en:"Current insurance policy, if applicable",
+es:"Póliza de seguro actual, si corresponde",
+ht:"Kontra asirans aktyèl, si sa aplikab"
+},
+
+{
+en:"Vehicle information for auto insurance",
+es:"Información del vehículo para seguro de automóvil",
+ht:"Enfòmasyon machin pou asirans machin"
+},
+
+{
+en:"Property information for home insurance",
+es:"Información de propiedad para seguro de vivienda",
+ht:"Enfòmasyon sou pwopriyete pou asirans kay"
+},
+
+{
+en:"Business information for commercial coverage",
+es:"Información empresarial para cobertura comercial",
+ht:"Enfòmasyon biznis pou asirans komèsyal"
+},
+
+{
+en:"Preferred coverage and budget considerations",
+es:"Cobertura preferida y consideraciones de presupuesto",
+ht:"Pwoteksyon ou prefere ak konsiderasyon bidjè"
+},
+
+{
+en:"Previous insurance information, if requested",
+es:"Información de seguros anteriores, si es solicitada",
+ht:"Enfòmasyon ansyen asirans, si yo mande sa"
+},
+
+{
+en:"Questions to discuss with a licensed insurance professional",
+es:"Preguntas para un profesional de seguros autorizado",
+ht:"Kesyon pou diskite ak yon pwofesyonèl asirans ki gen lisans"
+}
+
+];
+
+/* ========================================
+   OFFICIAL RESOURCES
+======================================== */
+
+const officialResources = [
+
+{
+url:"https://www.healthcare.gov/",
+en:[
+"HEALTH INSURANCE MARKETPLACE",
+"Official health insurance marketplace information."
+],
+es:[
+"MERCADO DE SEGUROS MÉDICOS",
+"Información oficial del mercado de seguros médicos."
+],
+ht:[
+"HEALTH INSURANCE MARKETPLACE",
+"Enfòmasyon ofisyèl sou mache asirans sante."
+]
+},
+
+{
+url:"https://www.medicare.gov/",
+en:[
+"MEDICARE",
+"Official Medicare information and coverage resources."
+],
+es:[
+"MEDICARE",
+"Información oficial y recursos de cobertura Medicare."
+],
+ht:[
+"MEDICARE",
+"Enfòmasyon ofisyèl ak resous sou Medicare."
+]
+},
+
+{
+url:"https://content.naic.org/",
+en:[
+"NAIC INSURANCE RESOURCES",
+"Insurance information and state regulator resources."
+],
+es:[
+"RECURSOS DE SEGUROS NAIC",
+"Información y recursos de reguladores estatales."
+],
+ht:[
+"RESOUS ASIRANS NAIC",
+"Enfòmasyon asirans ak resous regilatè chak eta."
+]
+},
+
+{
+url:"https://www.myfloridacfo.com/",
+en:[
+"FLORIDA INSURANCE RESOURCES",
+"Official Florida consumer and insurance information."
+],
+es:[
+"RECURSOS DE SEGUROS DE FLORIDA",
+"Información oficial de seguros y consumidores de Florida."
+],
+ht:[
+"RESOUS ASIRANS FLORIDA",
+"Enfòmasyon ofisyèl sou asirans ak pwoteksyon konsomatè Florida."
+]
+},
+
+{
+url:"https://www.in.gov/idoi/",
+en:[
+"INDIANA DEPARTMENT OF INSURANCE",
+"Official Indiana insurance regulatory resources."
+],
+es:[
+"DEPARTAMENTO DE SEGUROS DE INDIANA",
+"Recursos regulatorios oficiales de seguros de Indiana."
+],
+ht:[
+"DEPATMAN ASIRANS INDIANA",
+"Resous ofisyèl regilasyon asirans Indiana."
+]
+},
+
+{
+url:"https://www.dfs.ny.gov/",
+en:[
+"NEW YORK INSURANCE RESOURCES",
+"Official New York financial and insurance information."
+],
+es:[
+"RECURSOS DE SEGUROS DE NUEVA YORK",
+"Información financiera y de seguros oficial de Nueva York."
+],
+ht:[
+"RESOUS ASIRANS NEW YORK",
+"Enfòmasyon ofisyèl finansye ak asirans New York."
+]
+}
+
+];
+
+/* ========================================
+   LANGUAGE SYSTEM
+======================================== */
+
+const translations = {
+
+en:{
+
+home:"HOME",
+services:"INSURANCE",
+documents:"DOCUMENTS",
+quote:"GET A QUOTE",
+resources:"RESOURCES",
+contact:"CONTACT",
+module:"MODULE 05 — PROFESSIONAL SERVICES",
+title:"INSURANCE SERVICES",
+heroTitle:"PROTECT YOUR LIFE. PROTECT YOUR FUTURE.",
+heroDescription:"Explore insurance coverage options for yourself, your family, your home, your vehicle and your business. Connect with appropriately licensed insurance professionals.",
+explore:"EXPLORE INSURANCE SERVICES",
+requestQuote:"REQUEST A QUOTE",
+categories:"INSURANCE CATEGORIES",
+languages:"LANGUAGES",
+aiSupport:"AI ASSISTANCE",
+digital:"DIGITAL ACCESS",
+ourServices:"OUR INSURANCE SERVICES",
+serviceIntro:"Select an insurance category to request information and contact a qualified insurance professional.",
+process:"HOW IT WORKS",
+step1:"Choose Your Coverage",
+step1d:"Select the insurance category you want to explore.",
+step2:"Request Information",
+step2d:"Provide basic contact information for a consultation.",
+step3:"Consult A Licensed Professional",
+step3d:"Review available coverage, premiums, limitations and eligibility with an appropriately licensed professional.",
+important:"IMPORTANT INSURANCE NOTICE",
+legal:"Insurance products and availability vary by state, carrier and individual circumstances. Insurance solicitation, recommendations and sales must be handled by appropriately licensed professionals where required. Submitting a request does not create coverage, guarantee approval or constitute an insurance contract.",
+documentTitle:"INSURANCE DOCUMENT CHECKLIST",
+documentIntro:"Review documents that may apply to your selected insurance category. Requirements vary by product and carrier.",
+reset:"RESET CHECKLIST",
+reviewed:"DOCUMENT ITEMS REVIEWED",
+privacyTitle:"PROTECT YOUR PERSONAL INFORMATION",
+privacy:"Do not submit Social Security numbers, medical records, driver license numbers, financial account information or confidential insurance documents through public chat or unsecured email. Use a secure submission method approved by your provider.",
+quoteTitle:"INSURANCE QUOTE REQUEST CENTER",
+quoteIntro:"Complete this basic request to be contacted about insurance options. This is not an instant quote, insurance application or confirmation of coverage.",
+name:"FULL NAME",
+email:"EMAIL ADDRESS",
+phone:"PHONE NUMBER",
+selectInsurance:"SELECT INSURANCE TYPE",
+choose:"Choose an insurance category",
+coverage:"COVERAGE FOR",
+individual:"Individual",
+family:"Family",
+business:"Business",
+other:"Other",
+state:"STATE OF RESIDENCE OR RISK",
+zip:"ZIP CODE",
+date:"PREFERRED CONTACT DATE",
+location:"PREFERRED CONTACT LOCATION",
+language:"PREFERRED LANGUAGE",
+consent:"I agree to share this basic contact information with MAXIMAX MULTI SERVICES to respond to my insurance information request.",
+sendRequest:"PREPARE QUOTE REQUEST",
+call:"CALL CUSTOMER SERVICE",
+aiDescription:"Access our centralized AI Center for general insurance information and help locating appropriate resources. AI does not issue insurance policies, calculate binding premiums or replace a licensed insurance professional.",
+openAI:"OPEN AI CENTER",
+resourceTitle:"OFFICIAL INSURANCE RESOURCES",
+resourceIntro:"Access official insurance and consumer information.",
+openOfficial:"OPEN OFFICIAL WEBSITE",
+contactTitle:"CONTACT CENTER",
+back:"BACK TO MAXIMAX",
+prepared:"Your email request is prepared. Send it from your email application. No insurance quote or coverage has been confirmed."
+
+},
+
+es:{
+
+home:"INICIO",
+services:"SEGUROS",
+documents:"DOCUMENTOS",
+quote:"SOLICITAR COTIZACIÓN",
+resources:"RECURSOS",
+contact:"CONTACTO",
+module:"MÓDULO 05 — SERVICIOS PROFESIONALES",
+title:"SERVICIOS DE SEGUROS",
+heroTitle:"PROTEJA SU VIDA. PROTEJA SU FUTURO.",
+heroDescription:"Explore opciones de seguros para usted, su familia, vivienda, vehículo y empresa. Comuníquese con profesionales de seguros debidamente autorizados.",
+explore:"EXPLORAR SERVICIOS DE SEGUROS",
+requestQuote:"SOLICITAR COTIZACIÓN",
+categories:"CATEGORÍAS DE SEGUROS",
+languages:"IDIOMAS",
+aiSupport:"ASISTENCIA IA",
+digital:"ACCESO DIGITAL",
+ourServices:"NUESTROS SERVICIOS DE SEGUROS",
+serviceIntro:"Seleccione una categoría para solicitar información y contactar a un profesional autorizado.",
+process:"CÓMO FUNCIONA",
+step1:"Seleccione su Cobertura",
+step1d:"Seleccione la categoría de seguro que desea explorar.",
+step2:"Solicite Información",
+step2d:"Proporcione información básica de contacto para una consulta.",
+step3:"Consulte a un Profesional Autorizado",
+step3d:"Revise cobertura, primas, limitaciones y elegibilidad con un profesional autorizado.",
+important:"AVISO IMPORTANTE DE SEGUROS",
+legal:"Los productos y la disponibilidad varían según el estado, la aseguradora y las circunstancias individuales. La promoción, recomendación y venta de seguros deben ser realizadas por profesionales debidamente autorizados cuando corresponda. Una solicitud no crea cobertura, garantiza aprobación ni constituye un contrato de seguro.",
+documentTitle:"LISTA DE DOCUMENTOS DE SEGUROS",
+documentIntro:"Revise los documentos que puedan corresponder a su categoría. Los requisitos varían por producto y aseguradora.",
+reset:"RESTABLECER LISTA",
+reviewed:"DOCUMENTOS REVISADOS",
+privacyTitle:"PROTEJA SU INFORMACIÓN PERSONAL",
+privacy:"No envíe números de Seguro Social, registros médicos, números de licencia de conducir, información financiera ni documentos confidenciales por chat público o correo no seguro. Utilice un método seguro aprobado por su proveedor.",
+quoteTitle:"CENTRO DE SOLICITUD DE COTIZACIONES",
+quoteIntro:"Complete esta solicitud básica para recibir información. No constituye una cotización inmediata, solicitud formal de seguro ni confirmación de cobertura.",
+name:"NOMBRE COMPLETO",
+email:"CORREO ELECTRÓNICO",
+phone:"TELÉFONO",
+selectInsurance:"SELECCIONAR TIPO DE SEGURO",
+choose:"Seleccione una categoría",
+coverage:"COBERTURA PARA",
+individual:"Individual",
+family:"Familia",
+business:"Empresa",
+other:"Otro",
+state:"ESTADO DE RESIDENCIA O RIESGO",
+zip:"CÓDIGO POSTAL",
+date:"FECHA PREFERIDA DE CONTACTO",
+location:"UBICACIÓN DE CONTACTO PREFERIDA",
+language:"IDIOMA PREFERIDO",
+consent:"Acepto compartir esta información básica de contacto con MAXIMAX MULTI SERVICES para responder a mi solicitud de información de seguros.",
+sendRequest:"PREPARAR SOLICITUD DE COTIZACIÓN",
+call:"LLAMAR A SERVICIO AL CLIENTE",
+aiDescription:"Acceda al centro IA centralizado para información general de seguros y recursos. La IA no emite pólizas, calcula primas vinculantes ni reemplaza a un profesional autorizado.",
+openAI:"ABRIR CENTRO IA",
+resourceTitle:"RECURSOS OFICIALES DE SEGUROS",
+resourceIntro:"Acceda a información oficial de seguros y consumidores.",
+openOfficial:"ABRIR SITIO OFICIAL",
+contactTitle:"CENTRO DE CONTACTO",
+back:"VOLVER A MAXIMAX",
+prepared:"Su solicitud está preparada. Envíela desde su aplicación de correo. No se ha confirmado ninguna cotización ni cobertura."
+
+},
+
+ht:{
+
+home:"AKÈY",
+services:"ASIRANS",
+documents:"DOKIMAN",
+quote:"MANDE YON PRI",
+resources:"RESOUS",
+contact:"KONTAK",
+module:"MODIL 05 — SÈVIS PWOFESYONÈL",
+title:"SÈVIS ASIRANS",
+heroTitle:"PWOTEJE LAVI OU. PWOTEJE AVNI OU.",
+heroDescription:"Dekouvri opsyon asirans pou tèt ou, fanmi ou, kay ou, machin ou ak biznis ou. Kontakte pwofesyonèl asirans ki gen lisans apwopriye.",
+explore:"DEKOUVRI SÈVIS ASIRANS YO",
+requestQuote:"MANDE YON PRI ASIRANS",
+categories:"KATEGORI ASIRANS",
+languages:"LANG",
+aiSupport:"ASISTANS AI",
+digital:"AKSÈ DIJITAL",
+ourServices:"SÈVIS ASIRANS NOU YO",
+serviceIntro:"Chwazi yon kategori asirans pou mande enfòmasyon epi kontakte yon pwofesyonèl ki kalifye.",
+process:"KIJAN SA MACHE",
+step1:"Chwazi Pwoteksyon Ou",
+step1d:"Chwazi kategori asirans ou vle dekouvri a.",
+step2:"Mande Enfòmasyon",
+step2d:"Bay enfòmasyon kontak debaz pou yon konsiltasyon.",
+step3:"Konsilte Yon Pwofesyonèl Ki Gen Lisans",
+step3d:"Revize pwoteksyon, prim, limit ak kondisyon kalifikasyon avèk yon pwofesyonèl ki gen lisans apwopriye.",
+important:"AVI ENPÒTAN SOU ASIRANS",
+legal:"Pwodwi asirans ak disponibilite yo varye selon eta, konpayi asirans ak sitiyasyon chak moun. Pwomosyon, rekòmandasyon ak vant asirans dwe fèt pa pwofesyonèl ki gen lisans apwopriye lè lalwa mande sa. Soumèt yon demann pa kreye pwoteksyon, pa garanti apwobasyon epi li pa yon kontra asirans.",
+documentTitle:"LIS DOKIMAN ASIRANS",
+documentIntro:"Revize dokiman ki ka aplikab pou kategori asirans ou chwazi a. Kondisyon yo varye selon pwodwi ak konpayi asirans.",
+reset:"REKÒMANSE LIS LA",
+reviewed:"DOKIMAN OU REVIZE",
+privacyTitle:"PWOTEJE ENFÒMASYON PÈSONÈL OU",
+privacy:"Pa voye nimewo Social Security, dosye medikal, nimewo lisans chofè, enfòmasyon finansye oswa dokiman asirans konfidansyèl nan chat piblik oswa imèl ki pa sekirize. Sèvi ak yon metòd sekirize founisè sèvis ou apwouve.",
+quoteTitle:"SANT DEMANN PRI ASIRANS",
+quoteIntro:"Ranpli demann debaz sa a pou yo kontakte ou sou opsyon asirans. Sa pa yon pri asirans otomatik, yon aplikasyon asirans oswa yon konfimasyon pwoteksyon.",
+name:"NON KONPLÈ",
+email:"ADRÈS IMÈL",
+phone:"NIMEWO TELEFÒN",
+selectInsurance:"CHWAZI TIP ASIRANS",
+choose:"Chwazi yon kategori asirans",
+coverage:"PWOTEKSYON POU",
+individual:"Yon moun",
+family:"Fanmi",
+business:"Biznis",
+other:"Lòt",
+state:"ETA KOTE OU RETE OSWA KOTE RISK LA YE",
+zip:"ZIP CODE",
+date:"DAT KONTAK OU PREFERE",
+location:"ZÒN KONTAK OU PREFERE",
+language:"LANG OU PREFERE",
+consent:"Mwen dakò pataje enfòmasyon kontak debaz sa yo ak MAXIMAX MULTI SERVICES pou yo reponn demann enfòmasyon asirans mwen an.",
+sendRequest:"PREPARE DEMANN PRI ASIRANS",
+call:"RELE CUSTOMER SERVICE",
+aiDescription:"Antre nan AI CENTER santral nou an pou enfòmasyon jeneral sou asirans ak resous apwopriye. AI pa bay kontra asirans, pa kalkile prim definitif epi li pa ranplase yon pwofesyonèl asirans ki gen lisans.",
+openAI:"OUVRI AI CENTER",
+resourceTitle:"RESOUS OFISYÈL ASIRANS",
+resourceIntro:"Jwenn enfòmasyon ofisyèl sou asirans ak pwoteksyon konsomatè.",
+openOfficial:"OUVRI SIT OFISYÈL",
+contactTitle:"SANT KONTAK",
+back:"RETOUNEN NAN MAXIMAX",
+prepared:"Demann imèl ou pare. Voye li nan aplikasyon imèl ou. Okenn pri oswa pwoteksyon asirans poko konfime."
+
+}
+
+};
+
+/* ========================================
+   APPLICATION STATE
+======================================== */
+
+let currentLanguage = "en";
+
+const checkedDocuments = new Set();
+
+const serviceGrid =
+document.getElementById("serviceGrid");
+
+const insuranceSelect =
+document.getElementById("insuranceType");
+
+const checklist =
+document.getElementById("documentChecklist");
+
+/* ========================================
+   ELEMENT HELPERS
+======================================== */
+
+function createElement(tag,className,content){
+
+const element = document.createElement(tag);
+
+if(className){
+element.className = className;
+}
+
+if(content !== undefined){
+element.textContent = content;
+}
+
+return element;
+
+}
+
+function createLink(url,label,outline=false,external=false){
+
+const link = createElement(
+"a",
+outline ? "btn btn-outline" : "btn",
+label
+);
+
+link.href = url;
+
+if(external){
+
+link.target = "_blank";
+link.rel = "noopener noreferrer";
+
+}
+
+return link;
+
+}
+
+/* ========================================
+   INSURANCE SERVICES
+======================================== */
+
+function renderServices(){
+
+const dictionary =
+translations[currentLanguage];
+
+const previous =
+insuranceSelect.value;
+
+serviceGrid.replaceChildren();
+
+insuranceSelect.replaceChildren();
+
+const placeholder =
+new Option(dictionary.choose,"");
+
+placeholder.disabled = true;
+
+insuranceSelect.add(placeholder);
+
+insuranceServices.forEach((service,index)=>{
+
+const content =
+service[currentLanguage];
+
+const card =
+createElement("article","card");
+
+const number =
+createElement(
+
+"span",
+"card-number",
+String(index+1).padStart(2,"0")+" / 09"
+
+);
+
+const icon =
+createElement(
+"div",
+"card-icon",
+service.icon
+);
+
+icon.setAttribute("aria-hidden","true");
+
+const title =
+createElement("h3","",content[0]);
+
+const description =
+createElement("p","",content[1]);
+
+const button = createLink(
+
+"#quote",
+dictionary.requestQuote
+
+);
+
+button.addEventListener("click",()=>{
+
+insuranceSelect.value =
+service.id;
+
+document.getElementById("formStatus")
+.textContent = "";
+
+});
+
+card.append(
+
+number,
+icon,
+title,
+description,
+button
+
+);
+
+serviceGrid.appendChild(card);
+
+insuranceSelect.add(
+
+new Option(content[0],service.id)
+
+);
+
+});
+
+insuranceSelect.value = previous;
+
+if(insuranceSelect.selectedIndex < 0){
+
+insuranceSelect.value = "";
+
+}
+
+}
+
+/* ========================================
+   DOCUMENT CHECKLIST
+======================================== */
+
+function renderChecklist(){
+
+checklist.replaceChildren();
+
+insuranceDocuments.forEach((item,index)=>{
+
+const label =
+createElement("label","check-item");
+
+const checkbox =
+document.createElement("input");
+
+checkbox.type = "checkbox";
+
+checkbox.checked =
+checkedDocuments.has(index);
+
+const description =
+createElement(
+
+"span",
+"",
+item[currentLanguage]
+
+);
+
+checkbox.addEventListener("change",()=>{
+
+if(checkbox.checked){
+
+checkedDocuments.add(index);
+
+}else{
+
+checkedDocuments.delete(index);
+
+}
+
+updateProgress();
+
+});
+
+label.append(
+checkbox,
+description
+);
+
+checklist.appendChild(label);
+
+});
+
+updateProgress();
+
+}
+
+function updateProgress(){
+
+const total =
+insuranceDocuments.length;
+
+const completed =
+checkedDocuments.size;
+
+document.getElementById("progressBar")
+.style.width =
+
+(completed/total*100)+"%";
+
+document.getElementById("checkProgress")
+.textContent =
+
+completed+" / "+total+" — "+
+translations[currentLanguage].reviewed;
+
+}
+
+document.getElementById("resetChecklist")
+.addEventListener("click",()=>{
+
+checkedDocuments.clear();
+
+renderChecklist();
+
+});
+
+/* ========================================
+   OFFICIAL RESOURCES
+======================================== */
+
+function renderResources(){
+
+const grid =
+document.getElementById("resourcesGrid");
+
+grid.replaceChildren();
+
+officialResources.forEach(item=>{
+
+const content =
+item[currentLanguage];
+
+const card =
+createElement("article","resource");
+
+const title =
+createElement("h3","",content[0]);
+
+const description =
+createElement("p","",content[1]);
+
+const link =
+createLink(
+
+item.url,
+translations[currentLanguage].openOfficial,
+false,
+true
+
+);
+
+card.append(
+
+title,
+description,
+link
+
+);
+
+grid.appendChild(card);
+
+});
+
+}
+
+/* ========================================
+   LANGUAGE SWITCHING
+======================================== */
+
+function setLanguage(language){
+
+if(!Object.prototype.hasOwnProperty.call(
+translations,
+language
+)) return;
+
+currentLanguage = language;
+
+document.documentElement.lang =
+language;
+
+const dictionary =
+translations[language];
+
+document.querySelectorAll("[data-i18n]")
+.forEach(element=>{
+
+const key =
+element.dataset.i18n;
+
+if(dictionary[key] !== undefined){
+
+element.textContent =
+dictionary[key];
+
+}
+
+});
+
+document.querySelectorAll(".lang")
+.forEach(button=>{
+
+const active =
+button.dataset.lang === language;
+
+button.classList.toggle(
+"active",
+active
+);
+
+button.setAttribute(
+"aria-pressed",
+String(active)
+);
+
+});
+
+document.getElementById("preferredLanguage")
+.value = {
+
+en:"English",
+es:"Spanish",
+ht:"Haitian Creole"
+
+}[language];
+
+try{
+
+localStorage.setItem(
+"maximaxLanguage",
+language
+);
+
+}catch(error){}
+
+document.getElementById("formStatus")
+.textContent = "";
+
+renderServices();
+
+renderChecklist();
+
+renderResources();
+
+}
+
+document.querySelectorAll(".lang")
+.forEach(button=>{
+
+button.addEventListener("click",()=>{
+
+setLanguage(button.dataset.lang);
+
+});
+
+});
+
+/* ========================================
+   APPOINTMENT DATE
+======================================== */
+
+const now = new Date();
+
+document.getElementById("preferredDate")
+.min =
+
+now.getFullYear()+"-"+
+
+String(
+now.getMonth()+1
+).padStart(2,"0")+"-"+
+
+String(
+now.getDate()
+).padStart(2,"0");
+
+/* ========================================
+   INSURANCE QUOTE EMAIL REQUEST
+======================================== */
+
+document.getElementById("quoteForm")
+.addEventListener("submit",event=>{
+
+event.preventDefault();
+
+if(!event.currentTarget.reportValidity()){
+
+return;
+
+}
+
+if(!document.getElementById("contactConsent").checked){
+
+return;
+
+}
+
+const service = insuranceServices.find(
+
+item=>item.id === insuranceSelect.value
+
+);
+
+if(!service) return;
+
+const value = id =>
+
+document.getElementById(id)
+.value.trim();
+
+const subject =
+
+"MAXIMAX — INSURANCE QUOTE REQUEST";
+
+const body = [
+
+"MAXIMAX MULTI SERVICES",
+"INSURANCE SERVICES — MODULE 05",
+"",
+"INSURANCE INFORMATION REQUEST",
+"",
+"Name: "+value("customerName"),
+"Email: "+value("customerEmail"),
+"Phone: "+value("customerPhone"),
+"Insurance Type: "+service.en[0],
+"Coverage For: "+value("coverageType"),
+"State: "+value("customerState"),
+"ZIP Code: "+value("zipCode"),
+"Preferred Date: "+(
+value("preferredDate") ||
+"Flexible"
+),
+"Preferred Contact Location: "+value("office"),
+"Preferred Language: "+value("preferredLanguage"),
+"",
+"Please contact me regarding available insurance",
+"information and consultation with an appropriately",
+"licensed insurance professional.",
+"",
+"I agree to be contacted regarding this request.",
+"",
+"This is not a formal insurance application.",
+"No insurance coverage is requested to be bound",
+"through this email.",
+"",
+"Thank you."
+
+].join("\n");
+
+document.getElementById("formStatus")
+.textContent =
+
+translations[currentLanguage].prepared;
+
+window.location.href =
+
+"mailto:bss1815promaxdmp@gmail.com"+
+
+"?subject="+encodeURIComponent(subject)+
+
+"&body="+encodeURIComponent(body);
+
+});
+
+/* ========================================
+   INITIALIZATION
+======================================== */
+
+document.getElementById("currentYear")
+.textContent =
+
+now.getFullYear();
+
+let savedLanguage = "en";
+
+try{
+
+savedLanguage =
+
+localStorage.getItem("maximaxLanguage") ||
+"en";
+
+}catch(error){}
+
+setLanguage(
+
+Object.prototype.hasOwnProperty.call(
+translations,
+savedLanguage
+)
+
+? savedLanguage
+
+: "en"
+
+);
+
+</script>
+
+</body>
+</html>
