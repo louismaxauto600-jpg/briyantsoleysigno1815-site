@@ -1,27 +1,1428 @@
-<div class="service-card">
-  <h3>Tax Services</h3>
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<meta name="google" content="notranslate">
+<title>TAX SERVICES | MAXIMAX MULTI SERVICES</title>
 
-  <p class="service-intro">
-    Professional tax preparation, filing assistance, corrections, and support services.
-  </p>
+<style>
+:root{
+  --orange:#ff7900;
+  --apricot:#ffb366;
+  --black:#000;
+  --border:rgba(255,121,0,.45);
+}
 
-  <ul>
-    <li>Personal Tax Filing</li>
-    <li>Business Tax Filing</li>
-    <li>IRS Form Assistance</li>
-    <li>W-2 & 1099 Support</li>
-    <li>ITIN Application / Renewal</li>
-    <li>Tax Amendments</li>
-    <li>Tax Transcript Requests</li>
-    <li>Refund Status Checks</li>
-    <li>Tax Credit Assistance</li>
-    <li>Self-Employed Tax Support</li>
-    <li>Dependents & Filing Guidance</li>
-    <li>General Tax Support</li>
-  </ul>
+*{box-sizing:border-box;margin:0;padding:0}
 
-  <div class="service-buttons">
-    <a href="#contact" class="btn">START TAX REQUEST</a>
-    <a href="#upload" class="btn btn-secondary">UPLOAD DOCUMENTS</a>
-  </div>
+html{scroll-behavior:smooth}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:linear-gradient(135deg,#000 30%,#241000 65%,#000);
+  color:var(--apricot);
+  min-height:100vh;
+  line-height:1.6;
+}
+
+a{color:inherit;text-decoration:none}
+
+button,input,select{font:inherit}
+
+button{cursor:pointer}
+
+a:focus-visible,button:focus-visible,
+input:focus-visible,select:focus-visible{
+  outline:3px solid var(--apricot);
+  outline-offset:4px;
+}
+
+header{
+  background:#000;
+  border-bottom:2px solid var(--orange);
+  padding:16px 5%;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.header-inner{
+  max-width:1350px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.brand-logo{
+  width:72px;
+  height:72px;
+  border-radius:50%;
+  object-fit:contain;
+  background:#000;
+  border:2px solid var(--orange);
+  box-shadow:0 0 22px rgba(255,121,0,.4);
+}
+
+.brand h2{
+  font-size:20px;
+  font-weight:900;
+  color:var(--orange);
+}
+
+.brand small{
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.languages{
+  display:flex;
+  gap:7px;
+}
+
+.lang{
+  color:var(--apricot);
+  background:#000;
+  border:1px solid var(--orange);
+  border-radius:7px;
+  padding:9px 14px;
+  font-weight:900;
+}
+
+.lang.active{
+  background:var(--orange);
+  color:#000;
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  padding-top:16px;
+}
+
+nav a{
+  padding:8px 16px;
+  font-size:13px;
+  font-weight:900;
+  border:1px solid var(--border);
+  border-radius:6px;
+}
+
+nav a:hover{
+  background:var(--orange);
+  color:#000;
+}
+
+.hero{
+  text-align:center;
+  padding:75px 20px;
+  background:radial-gradient(ellipse at center,#482000,#130700 45%,#000 80%);
+  border-bottom:1px solid var(--border);
+}
+
+.seal{
+  width:170px;
+  height:170px;
+  margin:0 auto 25px;
+  border:5px double var(--orange);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:75px;
+  font-weight:900;
+  color:var(--orange);
+  background:radial-gradient(circle,#321400,#000);
+  box-shadow:0 0 30px rgba(255,121,0,.5);
+}
+
+.eyebrow{
+  color:var(--orange);
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:4px;
+}
+
+.hero h1{
+  font-size:clamp(40px,7vw,80px);
+  color:var(--orange);
+  font-weight:900;
+  line-height:1.15;
+  margin:18px 0;
+}
+
+.hero p{
+  max-width:760px;
+  margin:0 auto 25px;
+  font-size:18px;
+}
+
+.actions{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:25px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:15px 25px;
+  border-radius:9px;
+  border:2px solid var(--orange);
+  background:linear-gradient(135deg,#ffb366,#ff7900);
+  color:#000;
+  font-weight:900;
+  transition:transform .2s,box-shadow .2s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 25px rgba(255,121,0,.45);
+}
+
+.btn-outline{
+  background:#000;
+  color:var(--orange);
+}
+
+.container{
+  max-width:1250px;
+  margin:auto;
+  padding:65px 22px;
+}
+
+.section-title{
+  text-align:center;
+  color:var(--orange);
+  font-size:clamp(26px,4vw,42px);
+  font-weight:900;
+  margin-bottom:12px;
+}
+
+.subtitle{
+  text-align:center;
+  max-width:800px;
+  margin:0 auto 35px;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:15px;
+  margin-bottom:45px;
+}
+
+.stat{
+  text-align:center;
+  padding:20px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:linear-gradient(145deg,#000,#301400);
+}
+
+.stat strong{
+  display:block;
+  color:var(--orange);
+  font-size:28px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+
+.card{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  background:linear-gradient(145deg,#000 35%,#351500);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:28px;
+  transition:transform .2s,border-color .2s;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  border-color:var(--orange);
+}
+
+.card-number{
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:3px;
+  color:var(--orange);
+}
+
+.card-icon{
+  width:64px;
+  height:64px;
+  display:grid;
+  place-items:center;
+  border:1px solid var(--orange);
+  border-radius:12px;
+  background:#000;
+  color:var(--orange);
+  font-size:20px;
+  font-weight:900;
+  margin:16px 0;
+}
+
+.card h3{
+  color:var(--orange);
+  font-size:20px;
+  margin-bottom:12px;
+}
+
+.card p{flex:1}
+
+.card .btn{
+  margin-top:22px;
+  padding:11px 18px;
+  font-size:12px;
+}
+
+.panel{
+  background:linear-gradient(135deg,#000,#301400);
+  border:1px solid var(--border);
+  border-radius:17px;
+  padding:35px;
+  margin-top:30px;
+}
+
+.panel h2{
+  color:var(--orange);
+  margin-bottom:20px;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.step{
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:22px;
+}
+
+.step strong{
+  display:block;
+  font-size:30px;
+  color:var(--orange);
+}
+
+.step h3{margin:10px 0}
+
+.checklist{
+  display:grid;
+  gap:12px;
+}
+
+.check-item{
+  display:flex;
+  gap:13px;
+  align-items:flex-start;
+  padding:15px;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:9px;
+  cursor:pointer;
+}
+
+.check-item input{
+  accent-color:var(--orange);
+  width:19px;
+  height:19px;
+  margin-top:4px;
+  flex-shrink:0;
+}
+
+.progress-track{
+  height:10px;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:20px;
+  overflow:hidden;
+  margin:20px 0 12px;
+}
+
+.progress-bar{
+  width:0;
+  height:100%;
+  background:linear-gradient(90deg,#ff7900,#ffb366);
+  transition:width .3s;
+}
+
+#checkProgress{
+  font-weight:900;
+  color:var(--orange);
+  text-align:center;
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.field label{
+  font-weight:900;
+  font-size:14px;
+  color:var(--orange);
+}
+
+.field input,.field select{
+  width:100%;
+  background:#000;
+  color:var(--apricot);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:14px;
+  font-size:15px;
+  color-scheme:dark;
+}
+
+.field select option{
+  background:#000;
+  color:var(--apricot);
+}
+
+.ai-panel{
+  text-align:center;
+  border:2px solid var(--orange);
+  box-shadow:0 0 25px rgba(255,121,0,.15);
+}
+
+.notice{
+  padding:22px;
+  border-left:5px solid var(--orange);
+  margin-top:30px;
+  background:#100700;
+  font-size:14px;
+}
+
+.notice strong{color:var(--orange)}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+
+.contact-card{
+  text-align:center;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:24px;
+  overflow-wrap:anywhere;
+}
+
+.contact-card h3{
+  color:var(--orange);
+  margin-bottom:10px;
+}
+
+footer{
+  text-align:center;
+  background:#000;
+  border-top:2px solid var(--orange);
+  padding:40px 20px;
+}
+
+footer h3{
+  color:var(--orange);
+  letter-spacing:2px;
+}
+
+footer p{margin-top:10px}
+
+section[id]{scroll-margin-top:210px}
+
+@media(max-width:850px){
+  .grid,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+}
+
+@media(max-width:580px){
+  header{position:relative}
+  .header-inner{justify-content:center;text-align:center}
+  .brand h2{font-size:17px}
+  .grid,.contact-grid,.form-grid{grid-template-columns:1fr}
+  .hero{padding:45px 18px}
+  .panel{padding:22px}
+  .btn{width:100%}
+  section[id]{scroll-margin-top:20px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-inner">
+
+<a href="../index.html" class="brand">
+<img src="/maximax-multi-services.png"
+class="brand-logo"
+alt="MAXIMAX MULTI SERVICES"
+onerror="this.hidden=true">
+<div>
+<h2>MAXIMAX MULTI SERVICES</h2>
+<small>BSS1815 PRO-MAX DMP</small>
 </div>
+</a>
+
+<div class="languages">
+<button type="button" class="lang active" data-lang="en">ENG</button>
+<button type="button" class="lang" data-lang="es">ESP</button>
+<button type="button" class="lang" data-lang="ht">KRE</button>
+</div>
+
+</div>
+
+<nav>
+<a href="../index.html" data-i18n="home">HOME</a>
+<a href="#services" data-i18n="services">SERVICES</a>
+<a href="#documents" data-i18n="documents">DOCUMENTS</a>
+<a href="#appointment" data-i18n="appointment">APPOINTMENT</a>
+<a href="/ai-center.html">AI CENTER</a>
+<a href="#contact" data-i18n="contact">CONTACT</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="seal" aria-hidden="true">$</div>
+
+<div class="eyebrow" data-i18n="module">
+MODULE 02 — PROFESSIONAL SERVICES
+</div>
+
+<h1 data-i18n="title">TAX SERVICES</h1>
+
+<p data-i18n="hero">
+Professional tax preparation and document assistance
+for individuals, families, independent contractors
+and businesses.
+</p>
+
+<div class="actions">
+<a href="#services" class="btn" data-i18n="explore">
+EXPLORE TAX SERVICES
+</a>
+
+<a href="#appointment" class="btn btn-outline" data-i18n="book">
+REQUEST APPOINTMENT
+</a>
+</div>
+</section>
+
+<section class="container" id="services">
+
+<div class="stats">
+
+<div class="stat">
+<strong>09</strong>
+<span data-i18n="categories">SERVICE CATEGORIES</span>
+</div>
+
+<div class="stat">
+<strong>03</strong>
+<span data-i18n="languages">LANGUAGES</span>
+</div>
+
+<div class="stat">
+<strong>AI</strong>
+<span data-i18n="aiSupport">AI ASSISTANCE</span>
+</div>
+
+<div class="stat">
+<strong>24/7</strong>
+<span data-i18n="digital">DIGITAL ACCESS</span>
+</div>
+
+</div>
+
+<h2 class="section-title" data-i18n="ourServices">
+OUR TAX SERVICES
+</h2>
+
+<p class="subtitle" data-i18n="serviceIntro">
+Select the tax service that matches your needs.
+</p>
+
+<div class="grid" id="serviceGrid"></div>
+
+<noscript>
+<div class="notice">
+Please enable JavaScript for service selection
+or contact our service center by phone.
+</div>
+</noscript>
+
+<div class="panel">
+
+<h2 data-i18n="process">HOW IT WORKS</h2>
+
+<div class="steps">
+
+<div class="step">
+<strong>01</strong>
+<h3 data-i18n="step1">Choose Your Service</h3>
+<p data-i18n="step1d">
+Select your individual or business tax service.
+</p>
+</div>
+
+<div class="step">
+<strong>02</strong>
+<h3 data-i18n="step2">Prepare Your Documents</h3>
+<p data-i18n="step2d">
+Gather the documents applicable to your situation.
+</p>
+</div>
+
+<div class="step">
+<strong>03</strong>
+<h3 data-i18n="step3">Request An Appointment</h3>
+<p data-i18n="step3d">
+Contact our team to confirm your appointment,
+requirements and applicable fees.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="container" id="documents">
+
+<h2 class="section-title" data-i18n="documentTitle">
+TAX DOCUMENT CHECKLIST
+</h2>
+
+<p class="subtitle" data-i18n="documentIntro">
+Check the documents you have reviewed.
+Not every document applies to every taxpayer.
+</p>
+
+<div class="panel">
+
+<div class="checklist" id="documentChecklist"></div>
+
+<div class="progress-track">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+<p id="checkProgress" role="status" aria-live="polite">0 / 10</p>
+
+<div class="actions">
+<button type="button" class="btn btn-outline"
+id="resetChecklist" data-i18n="reset">
+RESET CHECKLIST
+</button>
+</div>
+
+</div>
+
+<div class="notice">
+<strong data-i18n="privacyTitle">
+YOUR PRIVACY MATTERS
+</strong>
+
+<p data-i18n="privacy">
+Never submit Social Security numbers, ITIN numbers,
+bank account information, tax returns or identity
+documents through public chat or unsecured email.
+Arrange a secure document submission method with our team.
+</p>
+</div>
+
+</section>
+
+<section class="container" id="appointment">
+
+<h2 class="section-title" data-i18n="appointmentTitle">
+TAX APPOINTMENT CENTER
+</h2>
+
+<p class="subtitle" data-i18n="appointmentIntro">
+Complete this basic request to contact our service center.
+Your appointment is subject to confirmation.
+</p>
+
+<div class="panel">
+
+<form id="appointmentForm">
+
+<div class="form-grid">
+
+<div class="field">
+<label for="customerName" data-i18n="name">FULL NAME</label>
+<input type="text" id="customerName"
+autocomplete="name" maxlength="100" required>
+</div>
+
+<div class="field">
+<label for="customerEmail" data-i18n="email">EMAIL ADDRESS</label>
+<input type="email" id="customerEmail"
+autocomplete="email" maxlength="150" required>
+</div>
+
+<div class="field">
+<label for="customerPhone" data-i18n="phone">PHONE NUMBER</label>
+<input type="tel" id="customerPhone"
+autocomplete="tel" maxlength="30">
+</div>
+
+<div class="field">
+<label for="taxService" data-i18n="selectService">SELECT TAX SERVICE</label>
+<select id="taxService" required></select>
+</div>
+
+<div class="field">
+<label for="taxYear" data-i18n="year">TAX YEAR</label>
+<select id="taxYear" required></select>
+</div>
+
+<div class="field">
+<label for="preferredDate" data-i18n="date">PREFERRED APPOINTMENT DATE</label>
+<input type="date" id="preferredDate">
+</div>
+
+<div class="field">
+<label for="office" data-i18n="location">PREFERRED CONTACT LOCATION</label>
+<select id="office">
+<option value="Orlando, Florida">ORLANDO — FLORIDA</option>
+<option value="Indianapolis, Indiana">INDIANAPOLIS — INDIANA</option>
+<option value="New York">NEW YORK</option>
+</select>
+</div>
+
+<div class="field">
+<label for="preferredLanguage" data-i18n="language">PREFERRED LANGUAGE</label>
+<select id="preferredLanguage">
+<option value="English">ENGLISH</option>
+<option value="Spanish">ESPAÑOL</option>
+<option value="Haitian Creole">KREYÒL</option>
+</select>
+</div>
+
+</div>
+
+<div class="actions">
+
+<button type="submit" class="btn" data-i18n="sendRequest">
+PREPARE EMAIL REQUEST
+</button>
+
+<a href="tel:+14076405166"
+class="btn btn-outline" data-i18n="call">
+CALL CUSTOMER SERVICE
+</a>
+
+</div>
+
+<p id="formStatus" role="status" aria-live="polite"
+style="text-align:center;margin-top:20px"></p>
+
+</form>
+</div>
+
+<div class="panel ai-panel">
+
+<div class="eyebrow">BSS1815 PRO-MAX DMP</div>
+
+<h2>AI CENTER</h2>
+
+<p data-i18n="aiDescription">
+Access our centralized AI Center for general tax
+information and assistance finding the appropriate service.
+</p>
+
+<div class="actions">
+<a href="/ai-center.html" class="btn" data-i18n="openAI">
+OPEN AI CENTER
+</a>
+</div>
+
+</div>
+
+<div class="notice">
+
+<strong data-i18n="important">IMPORTANT NOTICE</strong>
+
+<p data-i18n="legal">
+Tax services are subject to applicable requirements and
+availability. Tax results and refunds are not guaranteed.
+Services requiring professional credentials must be handled
+by appropriately qualified professionals.
+Confirm all fees and requirements before proceeding.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="contact">
+
+<h2 class="section-title" data-i18n="contactTitle">
+CONTACT CENTER
+</h2>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+<h3>ORLANDO — FLORIDA</h3>
+<a href="tel:+14076405166">(407) 640-5166</a>
+</div>
+
+<div class="contact-card">
+<h3>INDIANAPOLIS — INDIANA</h3>
+<a href="tel:+13175381150">(317) 538-1150</a>
+</div>
+
+<div class="contact-card">
+<h3>NEW YORK</h3>
+<a href="tel:+15162168494">(516) 216-8494</a>
+</div>
+
+<div class="contact-card">
+<h3>EMAIL</h3>
+<a href="mailto:bss1815promaxdmp@gmail.com">
+bss1815promaxdmp@gmail.com
+</a>
+</div>
+
+</div>
+
+<div class="actions">
+
+<a href="https://www.irs.gov/"
+target="_blank" rel="noopener noreferrer"
+class="btn">
+IRS — OFFICIAL WEBSITE
+</a>
+
+<a href="../index.html" class="btn btn-outline"
+data-i18n="back">
+BACK TO MAXIMAX
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<h3>MAXIMAX MULTI SERVICES</h3>
+<p>TAX SERVICES — MODULE 02</p>
+<p>BSS1815 PRO-MAX DMP</p>
+<p>DEVAN DEVAN NÈT™</p>
+<p>BATI POU JODI A • PARE POU DEMEN</p>
+<p>&copy; <span id="currentYear"></span> MAXIMAX MULTI SERVICES</p>
+</footer>
+
+<script>
+"use strict";
+
+const taxServices = [
+
+{
+id:"individual",
+icon:"1040",
+en:["Individual Tax Preparation","Assistance with individual income tax preparation and document organization."],
+es:["Preparación de Impuestos Individuales","Asistencia con impuestos personales y organización de documentos."],
+ht:["Preparasyon Taks Endividyèl","Asistans pou prepare deklarasyon taks pèsonèl ak òganize dokiman."]
+},
+
+{
+id:"business",
+icon:"BIZ",
+en:["Business Tax Services","Tax preparation assistance for businesses, subject to applicable requirements."],
+es:["Impuestos Empresariales","Asistencia tributaria para empresas según los requisitos aplicables."],
+ht:["Sèvis Taks Biznis","Asistans pou taks biznis selon kondisyon ki aplikab yo."]
+},
+
+{
+id:"federal",
+icon:"USA",
+en:["Federal & State Tax Assistance","Assistance organizing information for applicable federal and state tax returns."],
+es:["Impuestos Federales y Estatales","Asistencia con declaraciones federales y estatales."],
+ht:["Taks Federal ak Eta","Asistans pou òganize enfòmasyon pou deklarasyon taks federal ak eta."]
+},
+
+{
+id:"income",
+icon:"W-2",
+en:["W-2 & 1099 Services","Assistance reviewing employment and other income documents."],
+es:["Servicios W-2 y 1099","Asistencia con documentos de ingresos laborales y otros ingresos."],
+ht:["Sèvis W-2 ak 1099","Asistans pou revize dokiman revni travay ak lòt revni."]
+},
+
+{
+id:"self-employed",
+icon:"SE",
+en:["Self-Employment Tax Assistance","Document preparation assistance for independent contractors and self-employed individuals."],
+es:["Impuestos de Trabajadores Independientes","Asistencia documental para trabajadores independientes."],
+ht:["Taks Travay Endepandan","Asistans dokiman pou moun k ap travay pou tèt yo."]
+},
+
+{
+id:"itin",
+icon:"ITIN",
+en:["ITIN Assistance","General assistance with ITIN requirements and document preparation."],
+es:["Asistencia ITIN","Asistencia general con los requisitos y documentos ITIN."],
+ht:["Asistans ITIN","Asistans pou kondisyon ak preparasyon dokiman demann ITIN."]
+},
+
+{
+id:"amended",
+icon:"1040-X",
+en:["Amended Tax Returns","Assistance reviewing previously filed returns that may require corrections."],
+es:["Declaraciones Enmendadas","Asistencia con declaraciones que puedan necesitar correcciones."],
+ht:["Koreksyon Deklarasyon Taks","Asistans pou revize deklarasyon taks ki ka bezwen koreksyon."]
+},
+
+{
+id:"irs",
+icon:"IRS",
+en:["IRS Correspondence Assistance","Administrative assistance organizing IRS notices."],
+es:["Asistencia con Cartas del IRS","Asistencia administrativa para organizar notificaciones del IRS."],
+ht:["Asistans Lèt IRS","Asistans administratif pou òganize lèt IRS."]
+},
+
+{
+id:"documents",
+icon:"DOC",
+en:["Tax Document Preparation","Assistance organizing records and supporting tax documents."],
+es:["Preparación de Documentos Fiscales","Asistencia para organizar registros y documentos fiscales."],
+ht:["Preparasyon Dokiman Taks","Asistans pou òganize dosye ak dokiman sèvis taks."]
+}
+
+];
+
+const taxDocuments = [
+
+{
+en:"Valid identification",
+es:"Identificación válida",
+ht:"Pyès idantite valid"
+},
+
+{
+en:"Social Security or ITIN documentation, if applicable",
+es:"Documentación del Seguro Social o ITIN, si corresponde",
+ht:"Dokiman Social Security oswa ITIN, si sa aplikab"
+},
+
+{
+en:"W-2 income statements",
+es:"Documentos de ingresos W-2",
+ht:"Dokiman revni W-2"
+},
+
+{
+en:"1099 income statements",
+es:"Documentos de ingresos 1099",
+ht:"Dokiman revni 1099"
+},
+
+{
+en:"Previous tax returns",
+es:"Declaraciones de impuestos anteriores",
+ht:"Ansyen deklarasyon taks"
+},
+
+{
+en:"Dependent information, if applicable",
+es:"Información de dependientes, si corresponde",
+ht:"Enfòmasyon sou depandan, si sa aplikab"
+},
+
+{
+en:"Business income and expense records",
+es:"Registros de ingresos y gastos empresariales",
+ht:"Dosye revni ak depans biznis"
+},
+
+{
+en:"Health insurance tax documents, if applicable",
+es:"Documentos fiscales del seguro médico, si corresponde",
+ht:"Dokiman taks asirans sante, si sa aplikab"
+},
+
+{
+en:"Records supporting applicable deductions or credits",
+es:"Documentos de deducciones o créditos aplicables",
+ht:"Dokiman dediksyon oswa kredi taks ki aplikab"
+},
+
+{
+en:"IRS or state tax notices, if applicable",
+es:"Notificaciones fiscales federales o estatales, si corresponde",
+ht:"Lèt IRS oswa otorite taks eta, si sa aplikab"
+}
+
+];
+
+const translations = {
+
+en:{
+home:"HOME",
+services:"SERVICES",
+documents:"DOCUMENTS",
+appointment:"APPOINTMENT",
+contact:"CONTACT",
+module:"MODULE 02 — PROFESSIONAL SERVICES",
+title:"TAX SERVICES",
+hero:"Professional tax preparation and document assistance for individuals, families, independent contractors and businesses.",
+explore:"EXPLORE TAX SERVICES",
+book:"REQUEST APPOINTMENT",
+categories:"SERVICE CATEGORIES",
+languages:"LANGUAGES",
+aiSupport:"AI ASSISTANCE",
+digital:"DIGITAL ACCESS",
+ourServices:"OUR TAX SERVICES",
+serviceIntro:"Select the tax service that matches your needs.",
+request:"REQUEST SERVICE",
+process:"HOW IT WORKS",
+step1:"Choose Your Service",
+step1d:"Select your individual or business tax service.",
+step2:"Prepare Your Documents",
+step2d:"Gather the documents applicable to your situation.",
+step3:"Request An Appointment",
+step3d:"Contact our team to confirm your appointment, requirements and applicable fees.",
+documentTitle:"TAX DOCUMENT CHECKLIST",
+documentIntro:"Check the documents you have reviewed. Not every document applies to every taxpayer.",
+reset:"RESET CHECKLIST",
+reviewed:"DOCUMENT ITEMS REVIEWED",
+privacyTitle:"YOUR PRIVACY MATTERS",
+privacy:"Never submit Social Security numbers, ITIN numbers, bank account information, tax returns or identity documents through public chat or unsecured email. Arrange a secure document submission method with our team.",
+appointmentTitle:"TAX APPOINTMENT CENTER",
+appointmentIntro:"Complete this basic request. Your appointment is subject to confirmation.",
+name:"FULL NAME",
+email:"EMAIL ADDRESS",
+phone:"PHONE NUMBER",
+selectService:"SELECT TAX SERVICE",
+choose:"Choose a service",
+year:"TAX YEAR",
+date:"PREFERRED APPOINTMENT DATE",
+location:"PREFERRED CONTACT LOCATION",
+language:"PREFERRED LANGUAGE",
+sendRequest:"PREPARE EMAIL REQUEST",
+call:"CALL CUSTOMER SERVICE",
+aiDescription:"Access our centralized AI Center for general tax information and assistance finding the appropriate service.",
+openAI:"OPEN AI CENTER",
+important:"IMPORTANT NOTICE",
+legal:"Tax services are subject to applicable requirements and availability. Tax results and refunds are not guaranteed. Services requiring professional credentials must be handled by appropriately qualified professionals. Confirm all fees and requirements before proceeding.",
+contactTitle:"CONTACT CENTER",
+back:"BACK TO MAXIMAX",
+prepared:"Your email request is prepared. Send it using your email application. Your appointment is not confirmed yet."
+},
+
+es:{
+home:"INICIO",
+services:"SERVICIOS",
+documents:"DOCUMENTOS",
+appointment:"CITAS",
+contact:"CONTACTO",
+module:"MÓDULO 02 — SERVICIOS PROFESIONALES",
+title:"SERVICIOS DE IMPUESTOS",
+hero:"Asistencia profesional con impuestos y documentos para individuos, familias, trabajadores independientes y empresas.",
+explore:"EXPLORAR SERVICIOS",
+book:"SOLICITAR CITA",
+categories:"CATEGORÍAS DE SERVICIOS",
+languages:"IDIOMAS",
+aiSupport:"ASISTENCIA IA",
+digital:"ACCESO DIGITAL",
+ourServices:"NUESTROS SERVICIOS DE IMPUESTOS",
+serviceIntro:"Seleccione el servicio fiscal que corresponda a sus necesidades.",
+request:"SOLICITAR SERVICIO",
+process:"CÓMO FUNCIONA",
+step1:"Seleccione su Servicio",
+step1d:"Seleccione su servicio tributario individual o empresarial.",
+step2:"Prepare sus Documentos",
+step2d:"Reúna los documentos aplicables a su situación.",
+step3:"Solicite una Cita",
+step3d:"Contacte a nuestro equipo para confirmar su cita, requisitos y tarifas.",
+documentTitle:"LISTA DE DOCUMENTOS FISCALES",
+documentIntro:"Marque los documentos revisados. No todos son aplicables a cada contribuyente.",
+reset:"RESTABLECER LISTA",
+reviewed:"DOCUMENTOS REVISADOS",
+privacyTitle:"SU PRIVACIDAD ES IMPORTANTE",
+privacy:"Nunca envíe números de Seguro Social, ITIN, información bancaria, declaraciones fiscales o documentos de identidad por chat público o correo no seguro. Acuerde un método seguro con nuestro equipo.",
+appointmentTitle:"CENTRO DE CITAS FISCALES",
+appointmentIntro:"Complete esta solicitud básica. Su cita está sujeta a confirmación.",
+name:"NOMBRE COMPLETO",
+email:"CORREO ELECTRÓNICO",
+phone:"TELÉFONO",
+selectService:"SELECCIONAR SERVICIO",
+choose:"Seleccione un servicio",
+year:"AÑO FISCAL",
+date:"FECHA PREFERIDA",
+location:"UBICACIÓN DE CONTACTO PREFERIDA",
+language:"IDIOMA PREFERIDO",
+sendRequest:"PREPARAR SOLICITUD POR CORREO",
+call:"LLAMAR A SERVICIO AL CLIENTE",
+aiDescription:"Acceda a nuestro centro IA para información fiscal general y orientación sobre servicios.",
+openAI:"ABRIR CENTRO IA",
+important:"AVISO IMPORTANTE",
+legal:"Los servicios están sujetos a requisitos aplicables y disponibilidad. No se garantizan resultados fiscales ni reembolsos. Los servicios que requieren credenciales deben ser realizados por profesionales debidamente calificados. Confirme las tarifas y requisitos.",
+contactTitle:"CENTRO DE CONTACTO",
+back:"VOLVER A MAXIMAX",
+prepared:"Su solicitud está preparada. Envíela desde su aplicación de correo. Su cita todavía no está confirmada."
+},
+
+ht:{
+home:"AKÈY",
+services:"SÈVIS",
+documents:"DOKIMAN",
+appointment:"RANDEVOU",
+contact:"KONTAK",
+module:"MODIL 02 — SÈVIS PWOFESYONÈL",
+title:"SÈVIS TAKS",
+hero:"Asistans pwofesyonèl pou preparasyon taks ak dokiman pou moun, fanmi, travayè endepandan ak biznis.",
+explore:"DEKOUVRI SÈVIS TAKS YO",
+book:"MANDE RANDEVOU",
+categories:"KATEGORI SÈVIS",
+languages:"LANG",
+aiSupport:"ASISTANS AI",
+digital:"AKSÈ DIJITAL",
+ourServices:"SÈVIS TAKS NOU YO",
+serviceIntro:"Chwazi sèvis taks ki koresponn ak bezwen ou.",
+request:"MANDE SÈVIS",
+process:"KIJAN SA MACHE",
+step1:"Chwazi Sèvis Ou",
+step1d:"Chwazi sèvis taks pèsonèl oswa sèvis taks biznis ou.",
+step2:"Prepare Dokiman Ou",
+step2d:"Rasanble dokiman ki aplikab nan sitiyasyon ou.",
+step3:"Mande Yon Randevou",
+step3d:"Kontakte ekip nou an pou konfime randevou, kondisyon ak frè yo.",
+documentTitle:"LIS DOKIMAN TAKS",
+documentIntro:"Tcheke dokiman ou deja revize yo. Se pa tout dokiman ki aplikab pou chak moun.",
+reset:"REKÒMANSE LIS LA",
+reviewed:"DOKIMAN OU REVIZE",
+privacyTitle:"PWOTEKSYON ENFÒMASYON OU",
+privacy:"Pa janm voye nimewo Social Security, ITIN, enfòmasyon bankè, deklarasyon taks oswa pyès idantite nan chat piblik oswa imèl ki pa sekirize. Kontakte ekip nou an pou yon metòd sekirize.",
+appointmentTitle:"SANT RANDEVOU TAKS",
+appointmentIntro:"Ranpli demann sa a. Randevou a bezwen konfimasyon.",
+name:"NON KONPLÈ",
+email:"ADRÈS IMÈL",
+phone:"NIMEWO TELEFÒN",
+selectService:"CHWAZI SÈVIS TAKS",
+choose:"Chwazi yon sèvis",
+year:"ANE TAKS",
+date:"DAT RANDEVOU OU PREFERE",
+location:"ZÒN KONTAK OU PREFERE",
+language:"LANG OU PREFERE",
+sendRequest:"PREPARE DEMANN IMÈL",
+call:"RELE CUSTOMER SERVICE",
+aiDescription:"Antre nan AI CENTER santral nou an pou enfòmasyon jeneral sou taks ak asistans pou jwenn sèvis ki apwopriye.",
+openAI:"OUVRI AI CENTER",
+important:"AVI ENPÒTAN",
+legal:"Sèvis taks yo depann de kondisyon aplikab ak disponibilite. Nou pa garanti rezilta taks oswa ranbousman. Sèvis ki mande kalifikasyon pwofesyonèl dwe fèt pa moun ki gen kalifikasyon apwopriye. Konfime frè ak kondisyon anvan ou kòmanse.",
+contactTitle:"SANT KONTAK",
+back:"RETOUNEN NAN MAXIMAX",
+prepared:"Demann imèl ou pare. Voye li nan aplikasyon imèl ou. Randevou ou poko konfime."
+}
+
+};
+
+let currentLanguage = "en";
+
+const checkedDocuments = new Set();
+
+const serviceGrid = document.getElementById("serviceGrid");
+const serviceSelect = document.getElementById("taxService");
+const checklist = document.getElementById("documentChecklist");
+
+function renderServices(){
+
+const previousSelection = serviceSelect.value;
+const dictionary = translations[currentLanguage];
+
+serviceGrid.replaceChildren();
+serviceSelect.replaceChildren();
+
+const placeholder = new Option(dictionary.choose,"");
+placeholder.disabled = true;
+serviceSelect.add(placeholder);
+
+taxServices.forEach((service,index)=>{
+
+const content = service[currentLanguage];
+
+const article = document.createElement("article");
+article.className = "card";
+
+const number = document.createElement("span");
+number.className = "card-number";
+number.textContent = String(index+1).padStart(2,"0")+" / 09";
+
+const icon = document.createElement("div");
+icon.className = "card-icon";
+icon.textContent = service.icon;
+
+const title = document.createElement("h3");
+title.textContent = content[0];
+
+const description = document.createElement("p");
+description.textContent = content[1];
+
+const button = document.createElement("a");
+button.className = "btn";
+button.href = "#appointment";
+button.textContent = dictionary.request;
+
+button.addEventListener("click",()=>{
+
+serviceSelect.value = service.id;
+document.getElementById("formStatus").textContent = "";
+
+});
+
+article.append(number,icon,title,description,button);
+serviceGrid.appendChild(article);
+
+serviceSelect.add(new Option(content[0],service.id));
+
+});
+
+serviceSelect.value = previousSelection;
+
+if(serviceSelect.selectedIndex < 0){
+serviceSelect.value = "";
+}
+
+}
+
+function renderChecklist(){
+
+checklist.replaceChildren();
+
+taxDocuments.forEach((item,index)=>{
+
+const label = document.createElement("label");
+label.className = "check-item";
+
+const checkbox = document.createElement("input");
+checkbox.type = "checkbox";
+checkbox.checked = checkedDocuments.has(index);
+
+const description = document.createElement("span");
+description.textContent = item[currentLanguage];
+
+checkbox.addEventListener("change",()=>{
+
+if(checkbox.checked){
+checkedDocuments.add(index);
+}else{
+checkedDocuments.delete(index);
+}
+
+updateProgress();
+
+});
+
+label.append(checkbox,description);
+checklist.appendChild(label);
+
+});
+
+updateProgress();
+
+}
+
+function updateProgress(){
+
+const total = taxDocuments.length;
+const completed = checkedDocuments.size;
+
+document.getElementById("progressBar").style.width =
+(completed/total*100)+"%";
+
+document.getElementById("checkProgress").textContent =
+completed+" / "+total+" — "+
+translations[currentLanguage].reviewed;
+
+}
+
+document.getElementById("resetChecklist")
+.addEventListener("click",()=>{
+
+checkedDocuments.clear();
+renderChecklist();
+
+});
+
+function setLanguage(language){
+
+if(!translations[language]) return;
+
+currentLanguage = language;
+
+document.documentElement.lang = language;
+
+document.querySelectorAll("[data-i18n]").forEach(element=>{
+
+const key = element.dataset.i18n;
+
+if(translations[language][key] !== undefined){
+element.textContent = translations[language][key];
+}
+
+});
+
+document.querySelectorAll(".lang").forEach(button=>{
+
+const active = button.dataset.lang === language;
+
+button.classList.toggle("active",active);
+button.setAttribute("aria-pressed",String(active));
+
+});
+
+document.getElementById("preferredLanguage").value =
+{
+en:"English",
+es:"Spanish",
+ht:"Haitian Creole"
+}[language];
+
+try{
+localStorage.setItem("maximaxLanguage",language);
+}catch(error){}
+
+document.getElementById("formStatus").textContent = "";
+
+renderServices();
+renderChecklist();
+
+}
+
+document.querySelectorAll(".lang").forEach(button=>{
+
+button.addEventListener("click",()=>{
+setLanguage(button.dataset.lang);
+});
+
+});
+
+const now = new Date();
+const yearSelect = document.getElementById("taxYear");
+
+for(let year=now.getFullYear();year>=2010;year--){
+
+yearSelect.add(new Option(String(year),String(year)));
+
+}
+
+yearSelect.add(new Option("2009 or earlier","2009 or earlier"));
+yearSelect.value = String(now.getFullYear()-1);
+
+document.getElementById("preferredDate").min =
+now.getFullYear()+"-"+
+String(now.getMonth()+1).padStart(2,"0")+"-"+
+String(now.getDate()).padStart(2,"0");
+
+document.getElementById("appointmentForm")
+.addEventListener("submit",event=>{
+
+event.preventDefault();
+
+if(!event.currentTarget.reportValidity()) return;
+
+const service = taxServices.find(
+item=>item.id===serviceSelect.value
+);
+
+if(!service) return;
+
+const value = id =>
+document.getElementById(id).value.trim();
+
+const subject = "MAXIMAX — TAX SERVICES APPOINTMENT";
+
+const body = [
+
+"MAXIMAX MULTI SERVICES",
+"TAX SERVICES — MODULE 02",
+"",
+"APPOINTMENT REQUEST",
+"",
+"Name: "+value("customerName"),
+"Email: "+value("customerEmail"),
+"Phone: "+(value("customerPhone")||"Not provided"),
+"Service: "+service.en[0],
+"Tax Year: "+value("taxYear"),
+"Preferred Date: "+(value("preferredDate")||"Flexible"),
+"Preferred Location: "+value("office"),
+"Preferred Language: "+value("preferredLanguage"),
+"",
+"Please contact me to confirm availability, requirements and applicable fees.",
+"",
+"Thank you."
+
+].join("\n");
+
+document.getElementById("formStatus").textContent =
+translations[currentLanguage].prepared;
+
+window.location.href =
+"mailto:bss1815promaxdmp@gmail.com"+
+"?subject="+encodeURIComponent(subject)+
+"&body="+encodeURIComponent(body);
+
+});
+
+document.getElementById("currentYear").textContent =
+now.getFullYear();
+
+let savedLanguage = "en";
+
+try{
+savedLanguage =
+localStorage.getItem("maximaxLanguage")||"en";
+}catch(error){}
+
+setLanguage(
+translations[savedLanguage]?savedLanguage:"en"
+);
+
+</script>
+
+</body>
+</html>
