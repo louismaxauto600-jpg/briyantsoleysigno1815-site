@@ -1,0 +1,2267 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<meta name="google" content="notranslate">
+<meta name="description" content="MAXIMAX MULTI SERVICES — EOIR and BIA Immigration Court Resource Center.">
+<title>EOIR + BIA | MAXIMAX MULTI SERVICES</title>
+
+<style>
+:root{
+  --orange:#ff7900;
+  --apricot:#ffb366;
+  --black:#000;
+  --border:rgba(255,121,0,.45);
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  color-scheme:dark;
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:linear-gradient(135deg,#000 30%,#241000 65%,#000);
+  color:var(--apricot);
+  min-height:100vh;
+  line-height:1.6;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+button,input,select{
+  font:inherit;
+}
+
+button{
+  cursor:pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible{
+  outline:3px solid var(--apricot);
+  outline-offset:4px;
+}
+
+header{
+  background:#000;
+  border-bottom:2px solid var(--orange);
+  padding:16px 5%;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.header-inner{
+  max-width:1350px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.brand-logo{
+  width:72px;
+  height:72px;
+  border-radius:50%;
+  object-fit:contain;
+  background:#000;
+  border:2px solid var(--orange);
+  box-shadow:0 0 22px rgba(255,121,0,.4);
+}
+
+.brand h2{
+  color:var(--orange);
+  font-size:20px;
+  font-weight:900;
+}
+
+.brand small{
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.languages{
+  display:flex;
+  gap:7px;
+}
+
+.lang{
+  background:#000;
+  color:var(--apricot);
+  padding:9px 14px;
+  border:1px solid var(--orange);
+  border-radius:7px;
+  font-weight:900;
+}
+
+.lang.active{
+  background:var(--orange);
+  color:#000;
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  padding-top:16px;
+}
+
+nav a{
+  border:1px solid var(--border);
+  padding:8px 16px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:900;
+}
+
+nav a:hover{
+  background:var(--orange);
+  color:#000;
+}
+
+.hero{
+  text-align:center;
+  padding:75px 20px;
+  background:radial-gradient(
+    ellipse at center,
+    #482000,
+    #130700 45%,
+    #000 80%
+  );
+  border-bottom:1px solid var(--border);
+}
+
+.seal{
+  width:170px;
+  height:170px;
+  margin:0 auto 25px;
+  display:grid;
+  place-items:center;
+  border:5px double var(--orange);
+  border-radius:50%;
+  color:var(--orange);
+  background:radial-gradient(circle,#321400,#000);
+  font-size:80px;
+  box-shadow:0 0 35px rgba(255,121,0,.5);
+}
+
+.eyebrow{
+  color:var(--orange);
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:4px;
+}
+
+.hero h1{
+  color:var(--orange);
+  font-size:clamp(40px,8vw,85px);
+  line-height:1.15;
+  font-weight:900;
+  margin:20px 0;
+}
+
+.hero h2{
+  font-size:clamp(18px,3vw,28px);
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:820px;
+  margin:0 auto 25px;
+  font-size:18px;
+}
+
+.actions{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:25px;
+}
+
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#ffb366,#ff7900);
+  color:#000;
+  padding:14px 22px;
+  border:2px solid var(--orange);
+  border-radius:9px;
+  font-weight:900;
+  text-align:center;
+  transition:transform .2s,box-shadow .2s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 25px rgba(255,121,0,.45);
+}
+
+.btn-outline{
+  background:#000;
+  color:var(--orange);
+}
+
+.container{
+  max-width:1300px;
+  margin:auto;
+  padding:60px 22px;
+}
+
+.section-title{
+  color:var(--orange);
+  font-size:clamp(26px,4vw,42px);
+  font-weight:900;
+  text-align:center;
+  margin-bottom:12px;
+}
+
+.subtitle{
+  max-width:820px;
+  margin:0 auto 35px;
+  text-align:center;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:15px;
+  margin-bottom:45px;
+}
+
+.stat{
+  background:linear-gradient(145deg,#000,#301400);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:22px;
+  text-align:center;
+}
+
+.stat strong{
+  display:block;
+  color:var(--orange);
+  font-size:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+
+.card{
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(145deg,#000 35%,#351500);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:26px;
+  transition:transform .2s,border-color .2s;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  border-color:var(--orange);
+}
+
+.form-number{
+  display:inline-flex;
+  align-self:flex-start;
+  padding:10px 16px;
+  color:var(--orange);
+  background:#000;
+  border:1px solid var(--orange);
+  border-radius:8px;
+  font-size:18px;
+  font-weight:900;
+  margin-bottom:18px;
+}
+
+.card h3{
+  color:var(--orange);
+  font-size:20px;
+  margin-bottom:12px;
+}
+
+.card p{
+  flex:1;
+}
+
+.card-actions{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  margin-top:20px;
+}
+
+.card-actions .btn{
+  font-size:12px;
+  padding:11px 12px;
+}
+
+.panel{
+  background:linear-gradient(135deg,#000,#301400);
+  border:1px solid var(--border);
+  border-radius:17px;
+  padding:35px;
+  margin-top:30px;
+}
+
+.panel h2{
+  color:var(--orange);
+  margin-bottom:20px;
+}
+
+.search-box{
+  max-width:750px;
+  margin:25px auto;
+}
+
+.search-box label{
+  display:block;
+  color:var(--orange);
+  margin-bottom:10px;
+  font-weight:900;
+}
+
+.search-box input{
+  width:100%;
+  background:#000;
+  color:var(--apricot);
+  border:2px solid var(--orange);
+  border-radius:10px;
+  padding:16px;
+}
+
+#searchStatus{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.resources{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.resource{
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:22px;
+  display:flex;
+  flex-direction:column;
+}
+
+.resource h3{
+  color:var(--orange);
+  margin-bottom:12px;
+}
+
+.resource p{
+  flex:1;
+}
+
+.resource .btn{
+  font-size:12px;
+  margin-top:18px;
+}
+
+.notice{
+  background:#100700;
+  border-left:5px solid var(--orange);
+  padding:22px;
+  margin:25px 0;
+  font-size:14px;
+}
+
+.notice strong{
+  display:block;
+  color:var(--orange);
+  margin-bottom:8px;
+}
+
+.checklist{
+  display:grid;
+  gap:12px;
+}
+
+.check-item{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:15px;
+  cursor:pointer;
+}
+
+.check-item input{
+  accent-color:var(--orange);
+  width:19px;
+  height:19px;
+  flex-shrink:0;
+  margin-top:4px;
+}
+
+.progress-track{
+  height:10px;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:20px;
+  overflow:hidden;
+  margin:25px 0 12px;
+}
+
+.progress-bar{
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,#ff7900,#ffb366);
+  transition:width .3s;
+}
+
+#checkProgress{
+  color:var(--orange);
+  font-weight:900;
+  text-align:center;
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.field label{
+  color:var(--orange);
+  font-size:14px;
+  font-weight:900;
+}
+
+.field input,
+.field select{
+  width:100%;
+  background:#000;
+  color:var(--apricot);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:14px;
+}
+
+.field select option{
+  background:#000;
+  color:var(--apricot);
+}
+
+.ai-panel{
+  text-align:center;
+  border:2px solid var(--orange);
+  box-shadow:0 0 25px rgba(255,121,0,.18);
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+
+.contact-card{
+  text-align:center;
+  background:#000;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:24px;
+  overflow-wrap:anywhere;
+}
+
+.contact-card h3{
+  color:var(--orange);
+  margin-bottom:10px;
+}
+
+footer{
+  background:#000;
+  border-top:2px solid var(--orange);
+  text-align:center;
+  padding:40px 20px;
+}
+
+footer h3{
+  color:var(--orange);
+  letter-spacing:2px;
+}
+
+footer p{
+  margin-top:10px;
+}
+
+section[id]{
+  scroll-margin-top:220px;
+}
+
+@media(max-width:850px){
+  .grid,.resources,.stats{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:580px){
+  header{
+    position:relative;
+  }
+
+  .header-inner{
+    justify-content:center;
+    text-align:center;
+  }
+
+  .brand h2{
+    font-size:17px;
+  }
+
+  .grid,.resources,.contact-grid,.form-grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero{
+    padding:45px 18px;
+  }
+
+  .panel{
+    padding:22px;
+  }
+
+  .btn{
+    width:100%;
+  }
+
+  section[id]{
+    scroll-margin-top:20px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{
+    scroll-behavior:auto;
+  }
+
+  *{
+    transition:none!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="header-inner">
+
+<a href="../index.html" class="brand">
+
+<img
+src="/maximax-multi-services.png"
+class="brand-logo"
+alt="MAXIMAX MULTI SERVICES"
+onerror="this.hidden=true">
+
+<div>
+<h2>MAXIMAX MULTI SERVICES</h2>
+<small>BSS1815 PRO-MAX DMP</small>
+</div>
+
+</a>
+
+<div class="languages" aria-label="Language">
+
+<button type="button" class="lang active"
+data-lang="en" aria-pressed="true">ENG</button>
+
+<button type="button" class="lang"
+data-lang="es" aria-pressed="false">ESP</button>
+
+<button type="button" class="lang"
+data-lang="ht" aria-pressed="false">KRE</button>
+
+</div>
+
+</div>
+
+<nav>
+
+<a href="../index.html" data-i18n="home">HOME</a>
+<a href="#eoirForms">EOIR FORMS</a>
+<a href="#biaCenter">BIA CENTER</a>
+<a href="#caseTools" data-i18n="caseTools">CASE TOOLS</a>
+<a href="#documents" data-i18n="documents">DOCUMENTS</a>
+<a href="#appointment" data-i18n="appointment">APPOINTMENT</a>
+<a href="/ai-center.html">AI CENTER</a>
+<a href="#contact" data-i18n="contact">CONTACT</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+<div class="seal" aria-hidden="true">&#9878;</div>
+
+<div class="eyebrow" data-i18n="module">
+MODULE 04 — PROFESSIONAL SERVICES
+</div>
+
+<h1>EOIR + BIA</h1>
+
+<h2 data-i18n="heroTitle">
+IMMIGRATION COURT & APPEALS CENTER
+</h2>
+
+<p data-i18n="heroDescription">
+Access official immigration court forms,
+appeals resources, case information and
+administrative assistance in three languages.
+</p>
+
+<div class="actions">
+
+<a
+href="https://acis.eoir.justice.gov/en/"
+target="_blank"
+rel="noopener noreferrer"
+class="btn"
+data-i18n="checkCase">
+CHECK MY COURT CASE
+</a>
+
+<a href="#eoirForms"
+class="btn btn-outline"
+data-i18n="explore">
+EXPLORE EOIR FORMS
+</a>
+
+<a href="#appointment"
+class="btn btn-outline"
+data-i18n="book">
+REQUEST APPOINTMENT
+</a>
+
+</div>
+
+</section>
+
+<section class="container" id="eoirForms">
+
+<div class="stats">
+
+<div class="stat">
+<strong id="formCount">10</strong>
+<span data-i18n="formCategories">EOIR FORMS</span>
+</div>
+
+<div class="stat">
+<strong>03</strong>
+<span data-i18n="languages">LANGUAGES</span>
+</div>
+
+<div class="stat">
+<strong>AI</strong>
+<span data-i18n="aiSupport">AI ASSISTANCE</span>
+</div>
+
+<div class="stat">
+<strong>24/7</strong>
+<span data-i18n="digital">DIGITAL ACCESS</span>
+</div>
+
+</div>
+
+<h2 class="section-title">
+EOIR FORMS CENTER
+</h2>
+
+<p class="subtitle" data-i18n="formsIntro">
+Browse commonly used immigration court and BIA forms.
+Always obtain the current edition from the official
+Department of Justice forms directory.
+</p>
+
+<div class="notice">
+
+<strong data-i18n="important">
+IMPORTANT LEGAL NOTICE
+</strong>
+
+<p data-i18n="legal">
+MAXIMAX MULTI SERVICES is not a law firm.
+We do not provide legal advice, select immigration relief,
+prepare legal arguments or represent clients before
+immigration courts or the BIA.
+Our assistance is limited to lawful administrative services.
+Consult a licensed immigration attorney or an authorized
+DOJ-accredited representative for legal advice.
+</p>
+
+</div>
+
+<div class="search-box">
+
+<label for="formSearch" data-i18n="searchLabel">
+SEARCH EOIR FORMS
+</label>
+
+<input
+type="search"
+id="formSearch"
+placeholder="EOIR-26, EOIR-33, BIA..."
+autocomplete="off">
+
+</div>
+
+<p id="searchStatus"
+role="status"
+aria-live="polite"></p>
+
+<div class="grid" id="formsGrid"></div>
+
+<noscript>
+
+<div class="notice">
+Enable JavaScript for the interactive directory.
+Use the official EOIR forms directory below.
+</div>
+
+</noscript>
+
+<div class="actions">
+
+<a
+href="https://www.justice.gov/eoir/eoir-forms"
+target="_blank"
+rel="noopener noreferrer"
+class="btn"
+data-i18n="allForms">
+VIEW ALL OFFICIAL EOIR FORMS
+</a>
+
+</div>
+
+</section>
+
+<section class="container" id="biaCenter">
+
+<h2 class="section-title">
+BIA — BOARD OF IMMIGRATION APPEALS
+</h2>
+
+<p class="subtitle" data-i18n="biaIntro">
+Official appeal information, filing resources
+and fee information.
+</p>
+
+<div class="resources" id="biaGrid"></div>
+
+<div class="notice">
+
+<strong data-i18n="deadlineTitle">
+IMPORTANT — FILING DEADLINES
+</strong>
+
+<p data-i18n="deadline">
+Appeals and motions may have strict deadlines.
+Review your official decision and current EOIR instructions.
+Contact an authorized legal professional promptly.
+Requesting an appointment with MAXIMAX does not extend
+a filing deadline or submit an appeal.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="caseTools">
+
+<h2 class="section-title" data-i18n="caseTitle">
+IMMIGRATION COURT CASE TOOLS
+</h2>
+
+<p class="subtitle" data-i18n="caseIntro">
+Access official government systems directly.
+MAXIMAX does not collect A-Numbers or government
+login credentials through this page.
+</p>
+
+<div class="resources" id="resourcesGrid"></div>
+
+<div class="notice">
+
+<strong data-i18n="officialNotice">
+OFFICIAL COURT INFORMATION
+</strong>
+
+<p data-i18n="officialNoticeText">
+Online case information may be incomplete.
+Official court notices and decisions remain the
+authoritative source for your hearing and case information.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="documents">
+
+<h2 class="section-title" data-i18n="documentTitle">
+EOIR DOCUMENT CHECKLIST
+</h2>
+
+<p class="subtitle" data-i18n="documentIntro">
+Review documents that may be relevant to your case.
+This is not a determination of required evidence,
+eligibility or filing instructions.
+</p>
+
+<div class="panel">
+
+<div class="checklist" id="documentChecklist"></div>
+
+<div class="progress-track">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+<p id="checkProgress"
+role="status"
+aria-live="polite"></p>
+
+<div class="actions">
+
+<button type="button"
+id="resetChecklist"
+class="btn btn-outline"
+data-i18n="reset">
+RESET CHECKLIST
+</button>
+
+</div>
+
+</div>
+
+<div class="notice">
+
+<strong data-i18n="privacyTitle">
+PROTECT YOUR PERSONAL INFORMATION
+</strong>
+
+<p data-i18n="privacy">
+Never submit your A-Number, Social Security number,
+passport number, confidential court documents
+or payment details through public chat or unsecured email.
+Use official government systems or an approved secure method.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="appointment">
+
+<h2 class="section-title" data-i18n="appointmentTitle">
+EOIR ADMINISTRATIVE ASSISTANCE CENTER
+</h2>
+
+<p class="subtitle" data-i18n="appointmentIntro">
+Request administrative assistance for a service
+or document you have already identified.
+Appointments require confirmation.
+</p>
+
+<div class="panel">
+
+<form id="appointmentForm">
+
+<div class="form-grid">
+
+<div class="field">
+
+<label for="customerName" data-i18n="name">
+FULL NAME
+</label>
+
+<input
+type="text"
+id="customerName"
+autocomplete="name"
+maxlength="100"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="customerEmail" data-i18n="email">
+EMAIL ADDRESS
+</label>
+
+<input
+type="email"
+id="customerEmail"
+autocomplete="email"
+maxlength="150"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="customerPhone" data-i18n="phone">
+PHONE NUMBER
+</label>
+
+<input
+type="tel"
+id="customerPhone"
+autocomplete="tel"
+maxlength="30">
+
+</div>
+
+<div class="field">
+
+<label for="selectedForm" data-i18n="selectForm">
+SELECT FORM OR SERVICE
+</label>
+
+<select id="selectedForm" required></select>
+
+</div>
+
+<div class="field">
+
+<label for="preferredDate" data-i18n="date">
+PREFERRED APPOINTMENT DATE
+</label>
+
+<input type="date" id="preferredDate">
+
+</div>
+
+<div class="field">
+
+<label for="office" data-i18n="location">
+PREFERRED CONTACT LOCATION
+</label>
+
+<select id="office">
+
+<option value="Orlando, Florida">
+ORLANDO — FLORIDA
+</option>
+
+<option value="Indianapolis, Indiana">
+INDIANAPOLIS — INDIANA
+</option>
+
+<option value="New York">
+NEW YORK
+</option>
+
+</select>
+
+</div>
+
+<div class="field">
+
+<label for="preferredLanguage" data-i18n="language">
+PREFERRED LANGUAGE
+</label>
+
+<select id="preferredLanguage">
+
+<option value="English">ENGLISH</option>
+<option value="Spanish">ESPAÑOL</option>
+<option value="Haitian Creole">KREYÒL</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="actions">
+
+<button
+type="submit"
+class="btn"
+data-i18n="sendRequest">
+PREPARE EMAIL REQUEST
+</button>
+
+<a href="tel:+14076405166"
+class="btn btn-outline"
+data-i18n="call">
+CALL CUSTOMER SERVICE
+</a>
+
+</div>
+
+<p
+id="formStatus"
+role="status"
+aria-live="polite"
+style="text-align:center;margin-top:20px"></p>
+
+</form>
+
+</div>
+
+<div class="panel ai-panel">
+
+<div class="eyebrow">
+BSS1815 PRO-MAX DMP
+</div>
+
+<h2>AI CENTER</h2>
+
+<p data-i18n="aiDescription">
+Access our centralized AI Center for general information,
+official resources and administrative assistance.
+AI does not provide legal representation
+or determine eligibility for immigration relief.
+</p>
+
+<div class="actions">
+
+<a
+href="/ai-center.html"
+class="btn"
+data-i18n="openAI">
+OPEN AI CENTER
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container" id="contact">
+
+<h2 class="section-title" data-i18n="contactTitle">
+CONTACT CENTER
+</h2>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+
+<h3>ORLANDO — FLORIDA</h3>
+
+<a href="tel:+14076405166">
+(407) 640-5166
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>INDIANAPOLIS — INDIANA</h3>
+
+<a href="tel:+13175381150">
+(317) 538-1150
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>NEW YORK</h3>
+
+<a href="tel:+15162168494">
+(516) 216-8494
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<h3>EMAIL</h3>
+
+<a href="mailto:bss1815promaxdmp@gmail.com">
+bss1815promaxdmp@gmail.com
+</a>
+
+</div>
+
+</div>
+
+<div class="actions">
+
+<a
+href="https://www.justice.gov/eoir"
+target="_blank"
+rel="noopener noreferrer"
+class="btn">
+EOIR — OFFICIAL WEBSITE
+</a>
+
+<a
+href="./immigration-services.html#immigrationForms"
+class="btn btn-outline"
+data-i18n="immigration">
+IMMIGRATION SERVICES
+</a>
+
+<a
+href="../index.html"
+class="btn btn-outline"
+data-i18n="back">
+BACK TO MAXIMAX
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<h3>MAXIMAX MULTI SERVICES</h3>
+
+<p>EOIR + BIA — MODULE 04</p>
+
+<p>BSS1815 PRO-MAX DMP</p>
+
+<p>DEVAN DEVAN NÈT™</p>
+
+<p>BATI POU JODI A • PARE POU DEMEN</p>
+
+<p>
+&copy; <span id="currentYear"></span>
+MAXIMAX MULTI SERVICES
+</p>
+
+</footer>
+
+<script>
+"use strict";
+
+/* ========================================
+   OFFICIAL EOIR FORMS DIRECTORY
+======================================== */
+
+const formsDirectory =
+"https://www.justice.gov/eoir/eoir-forms";
+
+const eoirForms = [
+
+{
+code:"EOIR-26",
+en:["Appeal of Immigration Judge Decision","Notice of appeal from an immigration judge decision."],
+es:["Apelación de Decisión Judicial","Aviso de apelación de una decisión de un juez de inmigración."],
+ht:["Apèl Desizyon Jij Imigrasyon","Avi apèl kont yon desizyon jij imigrasyon."]
+},
+
+{
+code:"EOIR-26A",
+en:["Appeal Fee Waiver Request","Request for a fee waiver in applicable appeal or motion proceedings."],
+es:["Exención de Tarifa de Apelación","Solicitud de exención de tarifas cuando corresponda."],
+ht:["Demann Egzanpsyon Frè Apèl","Demann egzanpsyon frè pou apèl oswa mosyon lè sa aplikab."]
+},
+
+{
+code:"EOIR-27",
+representative:true,
+en:["BIA Representative Appearance","Appearance form for authorized attorneys or representatives before the BIA."],
+es:["Comparecencia ante la BIA","Formulario para abogados o representantes autorizados ante la BIA."],
+ht:["Reprezantasyon Devan BIA","Fòm pou avoka oswa reprezantan ki otorize devan BIA."]
+},
+
+{
+code:"EOIR-28",
+representative:true,
+en:["Immigration Court Representative Appearance","Appearance form for authorized attorneys or representatives before an immigration court."],
+es:["Comparecencia ante el Tribunal","Formulario para abogados o representantes autorizados ante el tribunal."],
+ht:["Reprezantasyon Devan Tribinal","Fòm pou avoka oswa reprezantan ki otorize devan tribinal imigrasyon."]
+},
+
+{
+code:"EOIR-29",
+en:["Appeal of Certain DHS Decisions","Notice of appeal to the BIA from certain DHS officer decisions."],
+es:["Apelación de Ciertas Decisiones DHS","Aviso de apelación ante la BIA de ciertas decisiones de DHS."],
+ht:["Apèl Kèk Desizyon DHS","Avi apèl devan BIA kont kèk desizyon DHS."]
+},
+
+{
+code:"EOIR-33/IC",
+en:["Change of Address — Immigration Court","Update contact information for a case pending before an immigration court."],
+es:["Cambio de Dirección — Tribunal","Actualización de información de contacto ante el tribunal."],
+ht:["Chanjman Adrès — Tribinal","Mizajou enfòmasyon kontak pou dosye devan tribinal imigrasyon."]
+},
+
+{
+code:"EOIR-33/BIA",
+en:["Change of Address — BIA","Update contact information for a case pending before the BIA."],
+es:["Cambio de Dirección — BIA","Actualización de información de contacto ante la BIA."],
+ht:["Chanjman Adrès — BIA","Mizajou enfòmasyon kontak pou dosye devan BIA."]
+},
+
+{
+code:"EOIR-42A",
+en:["Cancellation of Removal — Certain Permanent Residents","Application concerning cancellation of removal for certain permanent residents."],
+es:["Cancelación de Expulsión — Residentes Permanentes","Solicitud relacionada con cancelación de expulsión para ciertos residentes permanentes."],
+ht:["Anilasyon Ekspilsyon — Rezidan Pèmanan","Demann anilasyon ekspilsyon pou kèk rezidan pèmanan."]
+},
+
+{
+code:"EOIR-42B",
+en:["Cancellation of Removal — Certain Nonpermanent Residents","Application concerning cancellation of removal for certain nonpermanent residents."],
+es:["Cancelación de Expulsión — No Residentes Permanentes","Solicitud relacionada con cancelación de expulsión para ciertos no residentes permanentes."],
+ht:["Anilasyon Ekspilsyon — Moun Ki Pa Rezidan Pèmanan","Demann anilasyon ekspilsyon pou kèk moun ki pa rezidan pèmanan."]
+},
+
+{
+code:"EOIR-44",
+en:["Immigration Practitioner Complaint","Complaint concerning an immigration attorney or representative."],
+es:["Queja contra un Representante","Queja relacionada con un abogado o representante de inmigración."],
+ht:["Plent Kont Yon Reprezantan","Plent konsènan yon avoka oswa reprezantan imigrasyon."]
+}
+
+];
+
+/* ========================================
+   BIA RESOURCES
+======================================== */
+
+const biaResources = [
+
+{
+url:"https://www.justice.gov/eoir/forms",
+en:["BIA APPEAL FORMS","Official information about appeal forms and procedures."],
+es:["FORMULARIOS DE APELACIÓN","Información oficial sobre formularios y procedimientos de apelación."],
+ht:["FÒM APÈL BIA","Enfòmasyon ofisyèl sou fòm ak pwosedi apèl."]
+},
+
+{
+url:"https://www.justice.gov/eoir/types-appeals-motions-and-required-fees",
+en:["APPEALS, MOTIONS & FEES","Review official information about appeals, motions and required fees."],
+es:["APELACIONES, MOCIONES Y TARIFAS","Consulte información oficial sobre apelaciones, mociones y tarifas."],
+ht:["APÈL, MOSYON AK FRÈ","Verifye enfòmasyon ofisyèl sou apèl, mosyon ak frè."]
+},
+
+{
+url:"https://epay.eoir.justice.gov/",
+en:["EOIR PAYMENT PORTAL","Access the official government filing-fee payment system."],
+es:["PORTAL DE PAGOS EOIR","Acceda al sistema oficial de pago de tarifas."],
+ht:["PÒTAY PEMAN EOIR","Antre nan sistèm ofisyèl gouvènman pou peman frè."]
+}
+
+];
+
+/* ========================================
+   OFFICIAL CASE TOOLS
+======================================== */
+
+const officialResources = [
+
+{
+url:"https://acis.eoir.justice.gov/en/",
+en:["EOIR CASE STATUS","Access available immigration court and BIA case information."],
+es:["ESTADO DEL CASO EOIR","Consulte información disponible de casos del tribunal y la BIA."],
+ht:["ESTATI DOSYE EOIR","Verifye enfòmasyon disponib sou dosye tribinal oswa BIA."]
+},
+
+{
+url:"https://www.justice.gov/eoir/immigration-court-information",
+en:["IMMIGRATION COURT LOCATOR","Find immigration court locations and official contact information."],
+es:["LOCALIZADOR DE TRIBUNALES","Encuentre tribunales de inmigración e información de contacto."],
+ht:["JWENN TRIBINAL IMIGRASYON","Jwenn adrès ak kontak ofisyèl tribinal imigrasyon yo."]
+},
+
+{
+url:"https://www.justice.gov/eoir/ECAS",
+en:["ECAS ONLINE FILING","Official information about electronic court filing and access."],
+es:["PRESENTACIÓN ELECTRÓNICA ECAS","Información oficial sobre presentación electrónica."],
+ht:["ECAS — DEPOZE DOSYE SOU ENTÈNÈT","Enfòmasyon ofisyèl sou aksè ak depo dokiman elektwonik."]
+},
+
+{
+url:"https://respondentaccess.eoir.justice.gov/en/forms/",
+en:["RESPONDENT ACCESS","Access available official respondent forms and services."],
+es:["ACCESO DEL COMPARECIENTE","Acceda a formularios y servicios oficiales disponibles."],
+ht:["RESPONDENT ACCESS","Jwenn fòm ak sèvis ofisyèl ki disponib pou moun ki gen dosye."]
+},
+
+{
+url:"https://www.justice.gov/eoir/find-legal-representation",
+en:["FIND LEGAL REPRESENTATION","Find information about authorized immigration legal representatives."],
+es:["ENCONTRAR REPRESENTACIÓN LEGAL","Encuentre información sobre representantes legales autorizados."],
+ht:["JWENN REPREZANTASYON LEGAL","Jwenn enfòmasyon sou avoka ak reprezantan imigrasyon ki otorize."]
+},
+
+{
+url:"https://www.justice.gov/eoir/List-of-Pro-Bono-Legal-Service-Providers-icor",
+en:["PRO BONO LEGAL SERVICES","Access information about available free legal service providers."],
+es:["SERVICIOS LEGALES GRATUITOS","Consulte información sobre proveedores de servicios legales gratuitos."],
+ht:["SÈVIS LEGAL GRATIS","Jwenn enfòmasyon sou òganizasyon ak avoka ki ofri sèvis legal gratis."]
+},
+
+{
+url:"https://www.justice.gov/eoir/check-case-status",
+en:["COURT HEARING INFORMATION","Review official case-status resources and court information."],
+es:["INFORMACIÓN DE AUDIENCIAS","Consulte recursos oficiales sobre casos y audiencias."],
+ht:["ENFÒMASYON SOU ODYANS","Verifye resous ofisyèl sou dosye ak odyans tribinal."]
+},
+
+{
+url:"https://www.justice.gov/eoir/eoir-forms",
+en:["OFFICIAL FORMS & FEES","Access current EOIR forms, instructions and fee information."],
+es:["FORMULARIOS Y TARIFAS","Consulte formularios, instrucciones y tarifas actuales."],
+ht:["FÒM AK FRÈ OFISYÈL","Jwenn fòm, enstriksyon ak enfòmasyon sou frè aktyèl yo."]
+},
+
+{
+url:"https://www.justice.gov/eoir/contact-eoir",
+en:["CONTACT EOIR","Access official agency contact information."],
+es:["CONTACTAR EOIR","Consulte información oficial de contacto."],
+ht:["KONTAKTE EOIR","Jwenn enfòmasyon kontak ofisyèl ajans lan."]
+}
+
+];
+
+/* ========================================
+   DOCUMENT CHECKLIST
+======================================== */
+
+const documents = [
+
+{
+en:"Valid identification, if applicable",
+es:"Identificación válida, si corresponde",
+ht:"Pyès idantite valid, si sa aplikab"
+},
+
+{
+en:"Notice to Appear, if issued",
+es:"Notificación de comparecencia, si fue emitida",
+ht:"Notice to Appear, si yo te ba ou li"
+},
+
+{
+en:"Official hearing notices",
+es:"Notificaciones oficiales de audiencia",
+ht:"Avi ofisyèl odyans tribinal"
+},
+
+{
+en:"Immigration judge decisions, if applicable",
+es:"Decisiones del juez de inmigración",
+ht:"Desizyon jij imigrasyon, si sa aplikab"
+},
+
+{
+en:"BIA correspondence, if applicable",
+es:"Correspondencia de la BIA",
+ht:"Lèt ak korespondans BIA"
+},
+
+{
+en:"Copies of previously submitted applications",
+es:"Copias de solicitudes presentadas anteriormente",
+ht:"Kopi demann ou te deja soumèt"
+},
+
+{
+en:"Current contact and address information",
+es:"Información actual de contacto y dirección",
+ht:"Enfòmasyon kontak ak adrès aktyèl"
+},
+
+{
+en:"Translations, if required",
+es:"Traducciones, si son requeridas",
+ht:"Tradiksyon, si sa nesesè"
+},
+
+{
+en:"Previous filing receipts and correspondence",
+es:"Recibos y correspondencia de presentaciones anteriores",
+ht:"Resi ak korespondans ansyen depo dosye"
+},
+
+{
+en:"Current official form instructions",
+es:"Instrucciones oficiales actuales del formulario",
+ht:"Enstriksyon ofisyèl aktyèl fòm nan"
+}
+
+];
+
+/* ========================================
+   LANGUAGE SYSTEM
+======================================== */
+
+const translations = {
+
+en:{
+
+home:"HOME",
+caseTools:"CASE TOOLS",
+documents:"DOCUMENTS",
+appointment:"APPOINTMENT",
+contact:"CONTACT",
+module:"MODULE 04 — PROFESSIONAL SERVICES",
+heroTitle:"IMMIGRATION COURT & APPEALS CENTER",
+heroDescription:"Access official immigration court forms, appeals resources, case information and administrative assistance in three languages.",
+checkCase:"CHECK MY COURT CASE",
+explore:"EXPLORE EOIR FORMS",
+book:"REQUEST APPOINTMENT",
+formCategories:"EOIR FORMS",
+languages:"LANGUAGES",
+aiSupport:"AI ASSISTANCE",
+digital:"DIGITAL ACCESS",
+formsIntro:"Browse commonly used immigration court and BIA forms. Always obtain the current edition from the official Department of Justice forms directory.",
+important:"IMPORTANT LEGAL NOTICE",
+legal:"MAXIMAX MULTI SERVICES is not a law firm. We do not provide legal advice, select immigration relief, prepare legal arguments or represent clients before immigration courts or the BIA. Our assistance is limited to lawful administrative services. Consult a licensed immigration attorney or an authorized DOJ-accredited representative for legal advice.",
+searchLabel:"SEARCH EOIR FORMS",
+searchPlaceholder:"EOIR-26, EOIR-33, BIA...",
+results:"FORMS FOUND",
+noResults:"No matching forms found.",
+openForm:"OPEN OFFICIAL FORMS DIRECTORY",
+representative:"AUTHORIZED REPRESENTATIVES ONLY",
+request:"REQUEST ADMINISTRATIVE ASSISTANCE",
+allForms:"VIEW ALL OFFICIAL EOIR FORMS",
+biaIntro:"Official appeal information, filing resources and fee information.",
+deadlineTitle:"IMPORTANT — FILING DEADLINES",
+deadline:"Appeals and motions may have strict deadlines. Review your official decision and current EOIR instructions. Contact an authorized legal professional promptly. Requesting an appointment with MAXIMAX does not extend a filing deadline or submit an appeal.",
+caseTitle:"IMMIGRATION COURT CASE TOOLS",
+caseIntro:"Access official government systems directly. MAXIMAX does not collect A-Numbers or government login credentials through this page.",
+openOfficial:"OPEN OFFICIAL WEBSITE",
+officialNotice:"OFFICIAL COURT INFORMATION",
+officialNoticeText:"Online case information may be incomplete. Official court notices and decisions remain the authoritative source for your hearing and case information.",
+documentTitle:"EOIR DOCUMENT CHECKLIST",
+documentIntro:"Review documents that may be relevant to your case. This is not a determination of required evidence, eligibility or filing instructions.",
+reset:"RESET CHECKLIST",
+reviewed:"DOCUMENT ITEMS REVIEWED",
+privacyTitle:"PROTECT YOUR PERSONAL INFORMATION",
+privacy:"Never submit your A-Number, Social Security number, passport number, confidential court documents or payment details through public chat or unsecured email. Use official government systems or an approved secure method.",
+appointmentTitle:"EOIR ADMINISTRATIVE ASSISTANCE CENTER",
+appointmentIntro:"Request administrative assistance for a service or document you have already identified. Appointments require confirmation.",
+name:"FULL NAME",
+email:"EMAIL ADDRESS",
+phone:"PHONE NUMBER",
+selectForm:"SELECT FORM OR SERVICE",
+choose:"Choose a form or service",
+general:"General administrative assistance",
+date:"PREFERRED APPOINTMENT DATE",
+location:"PREFERRED CONTACT LOCATION",
+language:"PREFERRED LANGUAGE",
+sendRequest:"PREPARE EMAIL REQUEST",
+call:"CALL CUSTOMER SERVICE",
+aiDescription:"Access our centralized AI Center for general information, official resources and administrative assistance. AI does not provide legal representation or determine eligibility for immigration relief.",
+openAI:"OPEN AI CENTER",
+contactTitle:"CONTACT CENTER",
+immigration:"IMMIGRATION SERVICES",
+back:"BACK TO MAXIMAX",
+prepared:"Your email request is prepared. Send it from your email application. Your appointment is not confirmed yet."
+
+},
+
+es:{
+
+home:"INICIO",
+caseTools:"HERRAMIENTAS",
+documents:"DOCUMENTOS",
+appointment:"CITAS",
+contact:"CONTACTO",
+module:"MÓDULO 04 — SERVICIOS PROFESIONALES",
+heroTitle:"CENTRO DE TRIBUNALES Y APELACIONES",
+heroDescription:"Acceda a formularios oficiales, recursos de apelación, información de casos y asistencia administrativa en tres idiomas.",
+checkCase:"CONSULTAR MI CASO",
+explore:"EXPLORAR FORMULARIOS EOIR",
+book:"SOLICITAR CITA",
+formCategories:"FORMULARIOS EOIR",
+languages:"IDIOMAS",
+aiSupport:"ASISTENCIA IA",
+digital:"ACCESO DIGITAL",
+formsIntro:"Explore formularios de inmigración y de la BIA. Obtenga siempre la edición vigente del directorio oficial del Departamento de Justicia.",
+important:"AVISO LEGAL IMPORTANTE",
+legal:"MAXIMAX MULTI SERVICES no es un bufete de abogados. No ofrecemos asesoramiento legal, seleccionamos beneficios migratorios, preparamos argumentos legales ni representamos clientes ante tribunales o la BIA. Solo ofrecemos asistencia administrativa permitida. Consulte a un abogado autorizado o representante acreditado por el DOJ.",
+searchLabel:"BUSCAR FORMULARIOS EOIR",
+searchPlaceholder:"EOIR-26, EOIR-33, BIA...",
+results:"FORMULARIOS ENCONTRADOS",
+noResults:"No se encontraron formularios.",
+openForm:"ABRIR DIRECTORIO OFICIAL",
+representative:"SOLO REPRESENTANTES AUTORIZADOS",
+request:"SOLICITAR ASISTENCIA ADMINISTRATIVA",
+allForms:"VER TODOS LOS FORMULARIOS OFICIALES",
+biaIntro:"Información oficial sobre apelaciones, presentación y tarifas.",
+deadlineTitle:"IMPORTANTE — PLAZOS DE PRESENTACIÓN",
+deadline:"Las apelaciones y mociones pueden tener plazos estrictos. Revise su decisión oficial y las instrucciones vigentes de EOIR. Consulte pronto a un profesional legal autorizado. Solicitar una cita con MAXIMAX no amplía los plazos ni presenta una apelación.",
+caseTitle:"HERRAMIENTAS DE CASOS MIGRATORIOS",
+caseIntro:"Acceda directamente a sistemas oficiales. MAXIMAX no recopila números A ni credenciales gubernamentales en esta página.",
+openOfficial:"ABRIR SITIO OFICIAL",
+officialNotice:"INFORMACIÓN OFICIAL DEL TRIBUNAL",
+officialNoticeText:"La información en línea puede estar incompleta. Las notificaciones y decisiones oficiales del tribunal son la fuente autorizada de información.",
+documentTitle:"LISTA DE DOCUMENTOS EOIR",
+documentIntro:"Revise documentos posiblemente relevantes. Esta lista no determina requisitos de evidencia, elegibilidad ni instrucciones de presentación.",
+reset:"RESTABLECER LISTA",
+reviewed:"DOCUMENTOS REVISADOS",
+privacyTitle:"PROTEJA SU INFORMACIÓN PERSONAL",
+privacy:"Nunca envíe números A, Seguro Social, pasaporte, documentos judiciales confidenciales ni datos de pago por chat público o correo no seguro. Utilice sistemas oficiales o métodos seguros aprobados.",
+appointmentTitle:"CENTRO DE ASISTENCIA ADMINISTRATIVA EOIR",
+appointmentIntro:"Solicite asistencia administrativa para un servicio o documento previamente identificado. Las citas requieren confirmación.",
+name:"NOMBRE COMPLETO",
+email:"CORREO ELECTRÓNICO",
+phone:"TELÉFONO",
+selectForm:"SELECCIONAR FORMULARIO O SERVICIO",
+choose:"Seleccione un formulario o servicio",
+general:"Asistencia administrativa general",
+date:"FECHA PREFERIDA",
+location:"UBICACIÓN DE CONTACTO PREFERIDA",
+language:"IDIOMA PREFERIDO",
+sendRequest:"PREPARAR SOLICITUD POR CORREO",
+call:"LLAMAR A SERVICIO AL CLIENTE",
+aiDescription:"Acceda al centro IA centralizado para información general y recursos oficiales. La IA no representa legalmente ni determina elegibilidad para beneficios migratorios.",
+openAI:"ABRIR CENTRO IA",
+contactTitle:"CENTRO DE CONTACTO",
+immigration:"SERVICIOS DE INMIGRACIÓN",
+back:"VOLVER A MAXIMAX",
+prepared:"Su solicitud está preparada. Envíela desde su aplicación de correo. Su cita todavía no está confirmada."
+
+},
+
+ht:{
+
+home:"AKÈY",
+caseTools:"ZOUTI DOSYE",
+documents:"DOKIMAN",
+appointment:"RANDEVOU",
+contact:"KONTAK",
+module:"MODIL 04 — SÈVIS PWOFESYONÈL",
+heroTitle:"SANT TRIBINAL IMIGRASYON AK APÈL",
+heroDescription:"Jwenn fòm ofisyèl tribinal imigrasyon, resous apèl, enfòmasyon dosye ak asistans administratif nan twa lang.",
+checkCase:"VERIFYE DOSYE TRIBINAL MWEN",
+explore:"DEKOUVRI FÒM EOIR YO",
+book:"MANDE RANDEVOU",
+formCategories:"FÒM EOIR",
+languages:"LANG",
+aiSupport:"ASISTANS AI",
+digital:"AKSÈ DIJITAL",
+formsIntro:"Dekouvri fòm tribinal imigrasyon ak BIA yo. Toujou pran vèsyon aktyèl la nan repètwa ofisyèl Depatman Jistis la.",
+important:"AVI LEGAL ENPÒTAN",
+legal:"MAXIMAX MULTI SERVICES pa yon kabinè avoka. Nou pa bay konsèy legal, chwazi benefis imigrasyon, prepare agiman legal oswa reprezante kliyan devan tribinal imigrasyon oubyen BIA. Nou bay sèlman asistans administratif lalwa pèmèt. Konsilte yon avoka oswa yon reprezantan DOJ akredite ki otorize.",
+searchLabel:"CHÈCHE FÒM EOIR",
+searchPlaceholder:"EOIR-26, EOIR-33, BIA...",
+results:"FÒM KI JWENN",
+noResults:"Pa gen fòm ki koresponn.",
+openForm:"OUVRI REPÈTWA FÒM OFISYÈL",
+representative:"POU REPREZANTAN OTORIZE SÈLMAN",
+request:"MANDE ASISTANS ADMINISTRATIF",
+allForms:"WÈ TOUT FÒM EOIR OFISYÈL YO",
+biaIntro:"Enfòmasyon ofisyèl sou apèl, depo dosye ak frè.",
+deadlineTitle:"ENPÒTAN — DAT LIMIT",
+deadline:"Apèl ak mosyon kapab genyen dat limit strik. Revize desizyon ofisyèl ou ak enstriksyon EOIR aktyèl yo. Kontakte yon pwofesyonèl legal ki otorize rapidman. Mande yon randevou ak MAXIMAX pa pwolonje dat limit ni depoze yon apèl.",
+caseTitle:"ZOUTI DOSYE TRIBINAL IMIGRASYON",
+caseIntro:"Antre dirèkteman nan sistèm ofisyèl gouvènman yo. MAXIMAX pa kolekte A-Number oswa modpas kont gouvènman sou paj sa a.",
+openOfficial:"OUVRI SIT OFISYÈL",
+officialNotice:"ENFÒMASYON OFISYÈL TRIBINAL",
+officialNoticeText:"Enfòmasyon sou entènèt kapab enkonplè. Avi ak desizyon ofisyèl tribinal yo se sous otorize pou enfòmasyon sou odyans ak dosye ou.",
+documentTitle:"LIS DOKIMAN EOIR",
+documentIntro:"Revize dokiman ki ka gen rapò ak dosye ou. Lis sa a pa detèmine prèv obligatwa, kalifikasyon oswa enstriksyon pou depoze dosye.",
+reset:"REKÒMANSE LIS LA",
+reviewed:"DOKIMAN OU REVIZE",
+privacyTitle:"PWOTEJE ENFÒMASYON PÈSONÈL OU",
+privacy:"Pa janm voye A-Number, nimewo Social Security, nimewo paspò, dokiman tribinal konfidansyèl oswa enfòmasyon peman nan chat piblik oswa imèl ki pa sekirize. Sèvi ak sistèm ofisyèl oswa metòd sekirize ki apwouve.",
+appointmentTitle:"SANT ASISTANS ADMINISTRATIF EOIR",
+appointmentIntro:"Mande asistans administratif pou yon sèvis oswa dokiman ou deja idantifye. Randevou yo bezwen konfimasyon.",
+name:"NON KONPLÈ",
+email:"ADRÈS IMÈL",
+phone:"NIMEWO TELEFÒN",
+selectForm:"CHWAZI FÒM OSWA SÈVIS",
+choose:"Chwazi yon fòm oswa sèvis",
+general:"Asistans administratif jeneral",
+date:"DAT RANDEVOU OU PREFERE",
+location:"ZÒN KONTAK OU PREFERE",
+language:"LANG OU PREFERE",
+sendRequest:"PREPARE DEMANN IMÈL",
+call:"RELE CUSTOMER SERVICE",
+aiDescription:"Antre nan AI CENTER santral nou an pou enfòmasyon jeneral, resous ofisyèl ak asistans administratif. AI pa bay reprezantasyon legal ni detèmine kalifikasyon pou benefis imigrasyon.",
+openAI:"OUVRI AI CENTER",
+contactTitle:"SANT KONTAK",
+immigration:"SÈVIS IMIGRASYON",
+back:"RETOUNEN NAN MAXIMAX",
+prepared:"Demann imèl ou pare. Voye li nan aplikasyon imèl ou. Randevou ou poko konfime."
+
+}
+
+};
+
+/* ========================================
+   APPLICATION STATE
+======================================== */
+
+let currentLanguage = "en";
+
+const checkedDocuments = new Set();
+
+const formsGrid =
+document.getElementById("formsGrid");
+
+const formSearch =
+document.getElementById("formSearch");
+
+const selectedForm =
+document.getElementById("selectedForm");
+
+const checklist =
+document.getElementById("documentChecklist");
+
+/* ========================================
+   ELEMENT HELPERS
+======================================== */
+
+function createElement(tag,className,content){
+
+const element = document.createElement(tag);
+
+if(className){
+element.className = className;
+}
+
+if(content !== undefined){
+element.textContent = content;
+}
+
+return element;
+
+}
+
+function createLink(url,label,outline=false,external=false){
+
+const link = createElement(
+"a",
+outline ? "btn btn-outline" : "btn",
+label
+);
+
+link.href = url;
+
+if(external){
+
+link.target = "_blank";
+link.rel = "noopener noreferrer";
+
+}
+
+return link;
+
+}
+
+/* ========================================
+   EOIR FORMS SEARCH
+======================================== */
+
+function normalizeText(value){
+
+return value
+.toLowerCase()
+.normalize("NFD")
+.replace(/[\u0300-\u036f]/g,"")
+.replace(/[^a-z0-9]/g,"");
+
+}
+
+function renderForms(){
+
+const dictionary =
+translations[currentLanguage];
+
+const query =
+normalizeText(formSearch.value);
+
+formsGrid.replaceChildren();
+
+const filtered = eoirForms.filter(item=>{
+
+const content = normalizeText(
+
+[
+item.code,
+...item.en,
+...item.es,
+...item.ht
+].join(" ")
+
+);
+
+return content.includes(query);
+
+});
+
+filtered.forEach(item=>{
+
+const content = item[currentLanguage];
+
+const card =
+createElement("article","card");
+
+const number =
+createElement("span","form-number",item.code);
+
+const title =
+createElement("h3","",content[0]);
+
+const description =
+createElement("p","",content[1]);
+
+const actions =
+createElement("div","card-actions");
+
+const officialLink = createLink(
+
+formsDirectory,
+dictionary.openForm,
+false,
+true
+
+);
+
+officialLink.title = item.code;
+
+actions.appendChild(officialLink);
+
+if(item.representative){
+
+const notice = createElement(
+"strong",
+"",
+dictionary.representative
+);
+
+actions.appendChild(notice);
+
+}else{
+
+const requestLink = createLink(
+
+"#appointment",
+dictionary.request,
+true
+
+);
+
+requestLink.addEventListener("click",()=>{
+
+selectedForm.value = item.code;
+
+document.getElementById("formStatus")
+.textContent = "";
+
+});
+
+actions.appendChild(requestLink);
+
+}
+
+card.append(
+
+number,
+title,
+description,
+actions
+
+);
+
+formsGrid.appendChild(card);
+
+});
+
+document.getElementById("searchStatus")
+.textContent = filtered.length
+
+? filtered.length+" — "+dictionary.results
+
+: dictionary.noResults;
+
+}
+
+formSearch.addEventListener(
+"input",
+renderForms
+);
+
+/* ========================================
+   FORM SELECTION
+======================================== */
+
+function renderFormOptions(){
+
+const previous =
+selectedForm.value;
+
+const dictionary =
+translations[currentLanguage];
+
+selectedForm.replaceChildren();
+
+const placeholder =
+new Option(dictionary.choose,"");
+
+placeholder.disabled = true;
+
+selectedForm.add(placeholder);
+
+selectedForm.add(
+new Option(dictionary.general,"general")
+);
+
+eoirForms
+.filter(item=>!item.representative)
+.forEach(item=>{
+
+selectedForm.add(
+
+new Option(
+
+item.code+" — "+item[currentLanguage][0],
+item.code
+
+)
+
+);
+
+});
+
+selectedForm.value = previous;
+
+if(selectedForm.selectedIndex < 0){
+
+selectedForm.value = "";
+
+}
+
+}
+
+/* ========================================
+   OFFICIAL RESOURCES
+======================================== */
+
+function renderResources(items,gridId){
+
+const grid =
+document.getElementById(gridId);
+
+grid.replaceChildren();
+
+items.forEach(item=>{
+
+const content =
+item[currentLanguage];
+
+const card =
+createElement("article","resource");
+
+const title =
+createElement("h3","",content[0]);
+
+const description =
+createElement("p","",content[1]);
+
+const link = createLink(
+
+item.url,
+translations[currentLanguage].openOfficial,
+false,
+true
+
+);
+
+card.append(
+title,
+description,
+link
+);
+
+grid.appendChild(card);
+
+});
+
+}
+
+/* ========================================
+   DOCUMENT CHECKLIST
+======================================== */
+
+function renderChecklist(){
+
+checklist.replaceChildren();
+
+documents.forEach((item,index)=>{
+
+const label =
+createElement("label","check-item");
+
+const checkbox =
+document.createElement("input");
+
+checkbox.type = "checkbox";
+
+checkbox.checked =
+checkedDocuments.has(index);
+
+const text = createElement(
+
+"span",
+"",
+item[currentLanguage]
+
+);
+
+checkbox.addEventListener("change",()=>{
+
+if(checkbox.checked){
+
+checkedDocuments.add(index);
+
+}else{
+
+checkedDocuments.delete(index);
+
+}
+
+updateProgress();
+
+});
+
+label.append(
+checkbox,
+text
+);
+
+checklist.appendChild(label);
+
+});
+
+updateProgress();
+
+}
+
+function updateProgress(){
+
+const total = documents.length;
+
+const completed =
+checkedDocuments.size;
+
+document.getElementById("progressBar")
+.style.width =
+(completed/total*100)+"%";
+
+document.getElementById("checkProgress")
+.textContent =
+completed+" / "+total+" — "+
+translations[currentLanguage].reviewed;
+
+}
+
+document.getElementById("resetChecklist")
+.addEventListener("click",()=>{
+
+checkedDocuments.clear();
+
+renderChecklist();
+
+});
+
+/* ========================================
+   LANGUAGE SWITCHING
+======================================== */
+
+function setLanguage(language){
+
+if(!Object.prototype.hasOwnProperty.call(
+translations,
+language
+)) return;
+
+currentLanguage = language;
+
+document.documentElement.lang =
+language;
+
+const dictionary =
+translations[language];
+
+document.querySelectorAll("[data-i18n]")
+.forEach(element=>{
+
+const key =
+element.dataset.i18n;
+
+if(dictionary[key] !== undefined){
+
+element.textContent =
+dictionary[key];
+
+}
+
+});
+
+document.querySelectorAll(".lang")
+.forEach(button=>{
+
+const active =
+button.dataset.lang === language;
+
+button.classList.toggle(
+"active",
+active
+);
+
+button.setAttribute(
+"aria-pressed",
+String(active)
+);
+
+});
+
+formSearch.placeholder =
+dictionary.searchPlaceholder;
+
+document.getElementById("preferredLanguage")
+.value = {
+
+en:"English",
+es:"Spanish",
+ht:"Haitian Creole"
+
+}[language];
+
+try{
+
+localStorage.setItem(
+"maximaxLanguage",
+language
+);
+
+}catch(error){}
+
+document.getElementById("formStatus")
+.textContent = "";
+
+renderFormOptions();
+
+renderForms();
+
+renderResources(
+biaResources,
+"biaGrid"
+);
+
+renderResources(
+officialResources,
+"resourcesGrid"
+);
+
+renderChecklist();
+
+}
+
+document.querySelectorAll(".lang")
+.forEach(button=>{
+
+button.addEventListener("click",()=>{
+
+setLanguage(
+button.dataset.lang
+);
+
+});
+
+});
+
+/* ========================================
+   APPOINTMENT DATE
+======================================== */
+
+const now = new Date();
+
+document.getElementById("preferredDate")
+.min =
+
+now.getFullYear()+"-"+
+
+String(
+now.getMonth()+1
+).padStart(2,"0")+"-"+
+
+String(
+now.getDate()
+).padStart(2,"0");
+
+/* ========================================
+   APPOINTMENT EMAIL REQUEST
+======================================== */
+
+document.getElementById("appointmentForm")
+.addEventListener("submit",event=>{
+
+event.preventDefault();
+
+if(!event.currentTarget.reportValidity()){
+
+return;
+
+}
+
+const value = id =>
+
+document.getElementById(id)
+.value.trim();
+
+const selection =
+value("selectedForm");
+
+let serviceName = "";
+
+if(selection === "general"){
+
+serviceName =
+"General administrative assistance";
+
+}else{
+
+const item = eoirForms.find(
+
+form=>
+form.code === selection &&
+!form.representative
+
+);
+
+if(!item) return;
+
+serviceName =
+item.code+" — "+item.en[0];
+
+}
+
+const subject =
+"MAXIMAX — EOIR + BIA ADMINISTRATIVE ASSISTANCE";
+
+const body = [
+
+"MAXIMAX MULTI SERVICES",
+"EOIR + BIA — MODULE 04",
+"",
+"ADMINISTRATIVE ASSISTANCE REQUEST",
+"",
+"Name: "+value("customerName"),
+"Email: "+value("customerEmail"),
+"Phone: "+(
+value("customerPhone") ||
+"Not provided"
+),
+"Form or Service: "+serviceName,
+"Preferred Date: "+(
+value("preferredDate") ||
+"Flexible"
+),
+"Preferred Location: "+value("office"),
+"Preferred Language: "+value("preferredLanguage"),
+"",
+"Please contact me to confirm administrative service",
+"availability and applicable fees.",
+"",
+"This request does not constitute a court filing.",
+"No confidential court documents are attached.",
+"",
+"Thank you."
+
+].join("\n");
+
+document.getElementById("formStatus")
+.textContent =
+translations[currentLanguage].prepared;
+
+window.location.href =
+
+"mailto:bss1815promaxdmp@gmail.com"+
+
+"?subject="+encodeURIComponent(subject)+
+
+"&body="+encodeURIComponent(body);
+
+});
+
+/* ========================================
+   INITIALIZATION
+======================================== */
+
+document.getElementById("currentYear")
+.textContent =
+now.getFullYear();
+
+document.getElementById("formCount")
+.textContent =
+eoirForms.length;
+
+let savedLanguage = "en";
+
+try{
+
+savedLanguage =
+localStorage.getItem("maximaxLanguage") ||
+"en";
+
+}catch(error){}
+
+setLanguage(
+
+Object.prototype.hasOwnProperty.call(
+translations,
+savedLanguage
+)
+? savedLanguage
+: "en"
+
+);
+
+</script>
+
+</body>
+</html>
